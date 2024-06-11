@@ -199,3 +199,4 @@ The passage should be encoded using the element [&lt;sic&gt;](https://www.tei-c.
 ### How should I encode a conjecture?
 The conjecture should be encoded using the element [&lt;corr&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/examples-corr.html). This markup substitutes the angle brackets found in the text edition.  
 
+*written by Julia Jennifer Beine*
