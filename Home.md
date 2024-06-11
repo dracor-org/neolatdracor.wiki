@@ -1,5 +1,5 @@
 This wiki includes notes on the NeoLatDraCor:  
-* FAQs on Encoding Plays for the NeoLatDraCor in TEI  
+* [FAQs on Encoding Plays for the NeoLatDraCor in TEI](https://github.com/dracor-org/neolatdracor/wiki/FAQs-on-Encoding-Plays-for-the-NeoLatDraCor-in-TEI)  
 * Notes on the Subcorpora  
   * Notes on Camerarius digital  
   * Notes on the Jesuit Drama Corpus  
