@@ -1,4 +1,3 @@
-# Home
 This wiki includes notes on the NeoLatDraCor:  
 * FAQs on Encoding Plays for the NeoLatDraCor in TEI  
 * Notes on the Subcorpora  
