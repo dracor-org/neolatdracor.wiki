@@ -64,7 +64,7 @@ The ID should be assigned by adding the attribute [xml:id](https://tei-c.org/rel
 The ID should be in lowercase and must not contain spaces. Spaces may be substituted by underscores.  
 ### In the dramatic text, different names are used for a speaking character. How should I encode this information?
 While only one ID is assigned to such character, the different names may be listed in the element [&lt;persName&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-persName.html), e.g.:  
-&lt;person xml:id="panocnus" sex="MALE" type="servus"&gt;  
+&lt;person xml:id="panocnus" sex="MALE" role="servus"&gt;  
   &lt;persName&gt;Panocnus/servus/famulus&lt;/persName&gt;  
 &lt;/person&gt;  
 ### How should I encode speaking character groups in the element &lt;listPerson&gt;?
@@ -72,8 +72,8 @@ Encode character groups using the element [&lt;personGrp&gt;](https://www.tei-c.
 ### How should I encode the sex of a speaking character or character group in the element &lt;listPerson&gt;?
 Encode the sex of a character or character group by adding the attribute [sex](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-person.html#tei_att.sex) to the elements [&lt;person&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-person.html) or [&lt;personGrp&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-personGrp.html).  
 ### How may I encode stock characters?
-Encode stock characters by adding the attribute [type](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-att.typed.html) to the elements [&lt;person&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-person.html) or [&lt;personGrp&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-personGrp.html), e.g.:  
-&lt;person xml:id="daetrus" sex="MALE" type="coquus"&gt;  
+Encode stock characters by adding the attribute [role](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-role.html) to the elements [&lt;person&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-person.html) or [&lt;personGrp&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-personGrp.html), e.g.:  
+&lt;person xml:id="daetrus" sex="MALE" role="coquus"&gt;  
   &lt;persName&gt;Daetrus&lt;/persName&gt;  
 &lt;/person&gt;  
 ### How should I sort the attributes to the elements &lt;person&gt; or &lt;personGrp&gt;?
@@ -129,7 +129,7 @@ The information should be encoded using the element [&lt;stage&gt;](https://www.
 ### How should I encode illustrations and sheets of music interspersed in the dramatic text?
 Illustrations and sheets of music are not included in the TEI file. Their omission is indicated using the element [&lt;gap&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-gap.html) and adding the attribute [reason](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-gap.html#tei_att.reason).  
 An example from Macropedius’ *Hecastus*:  
-&lt;gap reason="figure"&gt;[muziekbalken]&lt;/gap&gt;  
+&lt;gap reason="figure"&gt;&lt;/gap&gt;  
 ### How should I encode page numbers of the text edition or the editio princeps?
 The page numbers should be encoded using the element [&lt;pb&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-pb.html) at the page beginning.  
 ### How should I encode a verse spoken by more than one character (i.e., an antilabe)?
