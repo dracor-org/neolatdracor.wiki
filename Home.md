@@ -1,4 +1,5 @@
 This wiki includes notes on the NeoLatDraCor:  
+* [[How to contribute to NeoLatDraCor]]
 * [[FAQs on Encoding Plays for the NeoLatDraCor in TEI]]  
 * Notes on the Subcorpora  
   * Notes on Camerarius digital  
