@@ -7,6 +7,7 @@ This workflow may be used to transform transcribed dramatic text in a .docx file
 3. Commit your marked-up .docx file to your branch. Update the pull request.  
 4. The marked-up file will be converted to TEI through an XProc pipeline. It will be available here.
 5. Revise the generated TEI file for any remaining issues. You may do this in the oXygen XML editor, using the oXygen framework.  
+
 ##Comments
 * If you are not familiar with git, contact the [chief-editor of the NeoLatDraCor](https://github.com/dracor-org/neolatdracor/blob/main/README.md) for support.
 * If you would like to contribute a play not yet in the repository, feel free to contact the chief-editor and/or create a pull request.
