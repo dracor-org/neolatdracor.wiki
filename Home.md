@@ -9,4 +9,4 @@ This wiki includes notes on the NeoLatDraCor:
   * Notes on the Joannes Luccarus Corpus  
   * [[Notes on the Macropedius Drama Corpus]]  
   * Notes on Theatrum Neolatinum  
-  * Notes on TransLatin  
+  * [[Notes on TransLatin]]  
