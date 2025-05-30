@@ -1,1 +1,1 @@
-tbd
+More information will follow soon. Check out the [DraCor oXygen Framework repository](https://github.com/dracor-org/dracor-oxygen-framework).
