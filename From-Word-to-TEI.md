@@ -7,7 +7,7 @@ This workflow may be used to transform transcribed dramatic text in a .docx file
 4. Commit your marked-up .docx file to your branch. Update the pull request.  
 5. Wait for a TEI file to be generated and added to your pull request. Currently, this needs to be done by a project member able to run the XProc transformation pipeline. We may automate this process later or make it easier for encoders to generate the TEI file themselves. You will be notified in the pull request once this is done. You will then be able to pull from the GitHub branch to make the TEI file available to your local computer.
 6. Depending on the feedback to your pull request, you may need to revise the markup in the .docx file. If this markup is fine, you can continue with step 7. Otherwise, revise the .docx file and go back to step 4.
-7. Revise the generated TEI file for any remaining issues. You may do this in the oXygen XML editor, using the [[oXygen Framework]]. 
+7. Revise the generated TEI file for any remaining issues. You may do this in the oXygen XML editor, using the [[Encoding Workflow with the DraCor oXygen Framework]]. 
 8. Commit your revised TEI file to your branch. Update the pull request. 
 
 ## Comments
