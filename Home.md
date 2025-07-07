@@ -1,6 +1,6 @@
 This wiki includes notes on the NeoLatDraCor:  
 * [[How to contribute to NeoLatDraCor]]
-  * [[oXygen Framework]]
+  * [[Encoding Workflow with the DraCor oXygen Framework]]
   * [[From Word to TEI]]
 * [[FAQs on Encoding Plays for the NeoLatDraCor in TEI]]  
 * Notes on the Subcorpora  
