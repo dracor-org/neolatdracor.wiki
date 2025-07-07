@@ -11,7 +11,10 @@ This workflow may be used to transform transcribed dramatic text in a .docx file
 8. Commit your revised TEI file to your branch. Update the pull request. 
 
 ## Comments
-* If you are not familiar with git, contact the [chief-editor of the NeoLatDraCor](https://github.com/dracor-org/neolatdracor/blob/main/README.md) for support.
-* If you would like to contribute a play not yet in the repository, feel free to contact the chief-editor and/or create a pull request.
+* If you are not familiar with git, contact the [chief editor of the NeoLatDraCor](https://github.com/dracor-org/neolatdracor/blob/main/README.md) for support.
+* If you would like to contribute a play not yet in the repository, feel free to contact the chief editor and/or create a pull request.
 
 This workflow has been developed and revised during the 1st NeoLatDraCor hackathon from 22 to 23 May 2025 in Prague.
+
+
+_written by Julia Jennifer Beine and Carsten Milling_
