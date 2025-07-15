@@ -2,7 +2,7 @@ This wiki includes notes on NeoLatDraCor:
 * [[How to contribute to NeoLatDraCor]]
   * [[Encoding Workflow with the DraCor oXygen Framework]]
   * [[From Word to TEI]]
-* [[FAQs on Encoding Plays for the NeoLatDraCor in TEI]]  
+* [[FAQs on Encoding Plays for NeoLatDraCor in TEI]]  
 * Notes on the Subcorpora  
   * Notes on Camerarius digital  
   * Notes on the Jesuit Drama Corpus  
