@@ -14,9 +14,17 @@ This workflow may be used to transform transcribed dramatic text in a .docx file
 1. Revise the generated TEI file for any remaining issues. You may do this in the oXygen XML editor, using the [DraCor oXygen Framework](https://github.com/dracor-org/neolatdracor/wiki/Encoding-Workflow-with-the-DraCor-oXygen-Framework). 
 1. Commit your revised TEI file to your topic branch. Update the pull request. 
 
-## Comments
+## Comments on the TransLatin Word Files
+If you choose to mark up a play related to the TransLatin project in Word, please consider the following aspects.  
+
+The TransLatin team has added the information „/front/“, „/main/“, and „/back/“ in places where they do not belong according to the [NeoLatDraCor Word markup guidelines](https://github.com/dracor-org/neolatdracor/tree/main/guidelines). Please make sure to move these additions to the right place; otherwise, the transformation of your marked-up Word file to TEI will not work properly. 
+
+In some cases, the TransLatin team has not transcribed the title page but added modern bibliographic information. The modern bibliographic information, thus, is not marked up as the title page in Word. You may transcribe and add the missing title page from the source text or digital source, but this is not necessary.
+
+## General Comments
 * If you are not familiar with git, contact the [chief editor of NeoLatDraCor](https://github.com/dracor-org/neolatdracor/blob/main/README.md) for support.
 * If you would like to contribute a play not yet in the repository, feel free to contact the [chief editor](https://github.com/dracor-org/neolatdracor/blob/main/README.md) and/or create a pull request.
+
 
 This workflow has been developed and revised during the 1st NeoLatDraCor hackathon from 22 to 23 May 2025 in Prague.
 
