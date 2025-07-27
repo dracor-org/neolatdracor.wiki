@@ -196,17 +196,17 @@ Note: In this passage, Epicuria gives orders to one of her two female servants o
 All speakers should be linked to the speech. To do so, use and add the attribute [who](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-att.ascribed.html) to the element [&lt;sp&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-sp.html).  
 An example from Macropedius’ *Rebelles*:  
 ```xml
-<sp who =“#aristippus“>
+<sp who ="#aristippus">
  <speaker>Did.</speaker>
- <l part=“I“>Heus vos, adeste.</l>
+ <l part="I">Heus vos, adeste.</l>
 </sp>
 <sp who ="#dyscolus #clopicus">
  <speaker>Libe.</speaker>
- <l part=“M“>hem.</l>
+ <l part="M">hem.</l>
 </sp>
-<sp who =“#aristippus“>
+<sp who ="#aristippus">
  <speaker>Didas.</speaker>
- <l part=“F“>quidnam ad haec promittitis?</l>
+ <l part="F">quidnam ad haec promittitis?</l>
 </sp>
 ```
 
