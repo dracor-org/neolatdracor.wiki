@@ -1,3 +1,3 @@
 The NeoLatDraCor team maintains a central metadata file. Based on that file, DraCor TEI skeletons that contain the metadata are generated. The TEI skeletons may serve as a basis for directly encoding the respective dramatic text in TEI (see the [Encoding Workflow with the DraCor oXygen Framework](https://github.com/dracor-org/neolatdracor/wiki/Encoding-Workflow-with-the-DraCor-oXygen-Framework)). If you prefer the [From Word to TEI Workflow](https://github.com/dracor-org/neolatdracor/wiki/From-Word-to-TEI) for one of the included dramas, the metadata will automatically be added through the transformation process via the XProc pipeline.
 
-The members of the NeoLatDraCor team may maintain the metadata file by following [these instructions]().
+The members of the NeoLatDraCor team may maintain the metadata file by following [these instructions](https://github.com/dracor-org/neolatdracor/wiki/How-to-maintain-the-Central-Metadata-File).
