@@ -4,6 +4,8 @@ This wiki includes notes on NeoLatDraCor:
   * [[From Word to TEI]]
 * [[FAQs on Encoding Plays for NeoLatDraCor in TEI]]  
 * [[Central Metadata File]]
+  * [[How to maintain the Central Metadata File]]
+  * [[Explanations on the Central Metadata File]]
 * Notes on the Subcorpora  
   * Notes on Camerarius digital  
   * Notes on the Jesuit Drama Corpus  
