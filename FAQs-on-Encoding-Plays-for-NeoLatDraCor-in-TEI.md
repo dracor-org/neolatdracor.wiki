@@ -24,7 +24,7 @@ The information should be encoded using the element [&lt;respStmt&gt;](https://w
 </respStmt>
 ```
   
-If the TEI file has been encoded by students as part of a teaching project, this is indicated as follows:  
+For instance, if the TEI file has been encoded by students as part of a teaching project, this is indicated as follows:  
 ```xml
 <respStmt>
 <resp>Converted to TEI under the supervision of</resp>
