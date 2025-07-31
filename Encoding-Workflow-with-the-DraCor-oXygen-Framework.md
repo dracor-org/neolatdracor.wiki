@@ -11,7 +11,7 @@ You may start your contribution to NeoLatDraCor by encoding a Neo-Latin play dir
 # Comments
 
 * Notes on steps 1 to 4: If the play you selected for encoding is listed in our overview (link t.b.a), we will provide the metadata. We are currently working on a workflow to generate TEI skeletons that already include the metadata from a central metadata file (link t.b.a.). You may then add the dramatic text itself to this skeleton file, encode it and thus complete the TEI file.  
-* If you would like to contribute a play that has not been included in our overview (link t.b.a.), feel free to contact the chief editor and/or create a pull request.
+* If you would like to contribute a play that has not been included in our overview (link t.b.a.), feel free to contact the chief editor and/or create a pull request. Note that any (edited) text to be published in NeoLatDraCor must be in the public domain or the copyright owner(s) of the text edition must have granted permission for its publication under the [CC0 licence](https://creativecommons.org/publicdomain/zero/1.0/).
 * If you are not familiar with git, contact the [chief editor of the NeoLatDraCor](https://github.com/dracor-org/neolatdracor/blob/main/README.md) for support.
 
 This workflow has been developed and revised during the 1st NeoLatDraCor hackathon from 22 to 23 May 2025 in Prague.
