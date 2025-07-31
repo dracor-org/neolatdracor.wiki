@@ -9,4 +9,6 @@ You may start your contribution by encoding a Neo-Latin play directly in the oXy
 **Contribute a ready TEI file**  
 You may open a pull request to contribute a TEI file validating against the latest version of the [DraCor schema](https://github.com/dracor-org/dracor-schema). If you do not have a GitHub account, you may contact the [chief editor](https://github.com/dracor-org/neolatdracor/blob/main/README.md) to contribute your TEI file. 
 
+Note that any (edited) text to be published in NeoLatDraCor must be in the public domain or the copyright owner(s) of the text edition must have granted permission for its publication under the [CC0 licence](https://creativecommons.org/publicdomain/zero/1.0/).
+
 _written by Julia Jennifer Beine_
