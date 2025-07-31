@@ -23,7 +23,7 @@ In some cases, the TransLatin team has not transcribed the title page but added 
 
 ## General Comments
 * If you are not familiar with git, contact the [chief editor of NeoLatDraCor](https://github.com/dracor-org/neolatdracor/blob/main/README.md) for support.
-* If you would like to contribute a play not yet in the repository, feel free to contact the [chief editor](https://github.com/dracor-org/neolatdracor/blob/main/README.md) and/or create a pull request.
+* If you would like to contribute a play not yet in the repository, feel free to contact the [chief editor](https://github.com/dracor-org/neolatdracor/blob/main/README.md) and/or create a pull request. Note that any (edited) text to be published in NeoLatDraCor must be in the public domain or the copyright owner(s) of the text edition must have granted permission for its publication under the [CC0 licence](https://creativecommons.org/publicdomain/zero/1.0/).
 
 
 This workflow has been developed and revised during the 1st NeoLatDraCor hackathon from 22 to 23 May 2025 in Prague.
