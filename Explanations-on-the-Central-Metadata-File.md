@@ -1,51 +1,535 @@
-| Metadata type                               | TEI markup                                                                                                                                                                                         | XPath                                                         | Comment                                                                                                                                                                                                             |
-| ------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Author surname                              | `<persName xml:lang="lat"><br><forename>Georgius</forename><br><surname>Macropedius</surname><br></persName>`                                                                                    | [XPath: teiHeader/fileDesc/titleStmt/author/persName/surname] | [Give the Latin name version.]                                                                                                                                                                                      |
-| Author forename                             | `<persName xml:lang="lat"><br><forename>Georgius</forename><br><surname>Macropedius</surname><br></persName>`                                                                                    | [XPath: teiHeader/fileDesc/titleStmt/author/persName/forname] | [Give the Latin name version.]                                                                                                                                                                                      |
-| Author Wikidata ID                          | `<idno type=”wikidata”>XXX</idno>`                                                                                                                                                               | [XPath: teiHeader/fileDesc/titleStmt/author/idno]             | /                                                                                                                                                                                                                   |
-| Author GND                                  | `<idno type=”pnd”>XXX</idno>`                                                                                                                                                                    | [XPath: teiHeader/fileDesc/titleStmt/author/idno]             | /                                                                                                                                                                                                                   |
-| Work main title                             | `<title type="main">XXX</title>`                                                                                                                                                                 | [XPath: teiHeader/fileDesc/titleStmt/title]                   | /                                                                                                                                                                                                                   |
-| Work subtitle                               | `<title type="sub">XXX</title>`                                                                                                                                                                  | [XPath: teiHeader/fileDesc/titleStmt/title]                   | /                                                                                                                                                                                                                   |
-| Work Wikidata ID                            | `<listRelation><br><relation name="wikidata"<br>active="https://dracor.org/entity/neolatXXXXXX"<br>passive="https://www.wikidata.org/wiki/YYY"/><br></listRelation>`                             | [XPath: standOff/listRelation/relation]                       | [If applicable.]                                                                                                                                                                                                    |
-| Printed                                     | `<listEvent><br><event type="print" when="XXXX"> <desc/> </event><br><event type="premiere" when="YYYY"> <desc/> </event><br><event type="written" when="ZZZZ"></desc> </event><br></listEvent>` | [XPath: standOff/listEvent/event]                             | [Give the year of the first print of this author’s version.<br>If the date is not clear, you may specify as follows: “not before AAAA, not after BBBB”.]                                                            |
-| Written                                     | `<listEvent><br><event type="print" when="XXXX"> <desc/> </event><br><event type="premiere" when="YYYY"> <desc/> </event><br><event type="written" when="ZZZZ"></desc> </event><br></listEvent>` | [XPath: standOff/listEvent/event]                             | [If the date is not clear, you may specify as follows: “not before AAAA, not after BBBB”.]                                                                                                                          |
-| Premiered                                   | `<listEvent><br><event type="print" when="XXXX"> <desc/> </event><br><event type="premiere" when="YYYY"> <desc/> </event><br><event type="written" when="ZZZZ"></desc> </event><br></listEvent>` | [XPath: standOff/listEvent/event]                             | [If the date is not clear, you may specify as follows: “not before AAAA, not after BBBB”.]                                                                                                                          |
-| Prose/verse                                 | /                                                                                                                                                                                                  | /                                                             | [Accepted values are “prose”, “verse”, or “mixed”.]                                                                                                                                                                 |
-| Genre                                       | `<textClass><br><keywords><br><term type="genreTitle">XXX</term><br></keywords><br><classCode scheme="http://www.wikidata.org/entity/">YYY</classCode><br></textClass>`                          | [XPath: teiHeader/profileDesc/textClass/keywords/term]        | /                                                                                                                                                                                                                   |
-| Genre Wikidata ID                           | `<textClass><br><keywords><br><term type="genreTitle">XXX</term><br></keywords><br><classCode scheme="http://www.wikidata.org/entity/">YYY</classCode><br></textClass>`                          | [XPath: teiHeader/profileDesc/textClass/classCode]            | /                                                                                                                                                                                                                   |
-| Region                                      | `<creation><br><region><br><ref target="https://www.wikidata.org/wiki/YYY">XXX</ref><br></region><br></creation>`                                                                                |                                                               | [Give the (historical) region at the time of creation.<br>It should have a Wikidata ID.]                                                                                                                            |
-| Region Wikidata ID                          | `<creation><br><region><br><ref target="https://www.wikidata.org/wiki/YYY">XXX</ref><br></region><br></creation>`                                                                                | [XPath: teiHeader/profileDesc/creation/region/ref]            | /                                                                                                                                                                                                                   |
-| Associated project in NeoLatDraCor          | /                                                                                                                                                                                                  | /                                                             | /                                                                                                                                                                                                                   |
-| Source manuscript                           | `<bibl type="originalSource">YYY</bibl><br><br><p>Copyright of the manuscript (c) XXX. Cf. <title>YYYY</title></p>`                                                                              | [XPath: teiHeader/fileDesc/publicationStmt/availability/p]    | [If applicable, give the bibliographical information of the source manuscript.]                                                                                                                                     |
-| Manuscript date                             | /                                                                                                                                                                                                  | /                                                             | /                                                                                                                                                                                                                   |
-| Copyright of manuscript                     | `<p>Copyright of manuscript (c) XXX. Cf. <title>YYYY</title></p>`                                                                                                                                | [XPath: teiHeader/fileDesc/publicationStmt/availability/p]    | [If applicable, give the copyright holder(s) of the manuscript.<br>This may be the archive(s) that hold(s) the manuscript.<br>Multiple copyright holders must be separated by a semicolon.]                         |
-| URL of manuscript                           | `<bibl type="originalSource"><br>[...]<br>XXX<br></bibl>`                                                                                                                                        |                                                               | [If applicable.]                                                                                                                                                                                                    |
-| Source text edition                         | `<bibl type="originalSource">YYY</bibl><br><br><p>Copyright of the text edition (c) XXX. Cf. <title>YYYY</title></p>`                                                                            | [XPath: teiHeader/fileDesc/publicationStmt/availability/p]    | [If applicable, give the bibliographical information of the source text edition.<br>This may also be the source edition of the digital source you use.]                                                             |
-| Editor of source text edition               | `<editor>UUU</editor><br>\<editor> VVV</editor>`                                                                                                                                                  | [XPath: teiHeader/fileDesc/titleStmt/editor]                  | [If applicable, give the editor(s) of the source text edition.<br>Give the information as follows: forename surname.<br>Multiple editors must be separated by a semicolon.]                                         |
-| Publication date of source text edition     | /                                                                                                                                                                                                  | /                                                             | /                                                                                                                                                                                                                   |
-| Copyright of source text edition            | `<p>Copyright of the text edition (c) XXX. Cf. <title>YYYY</title></p>`                                                                                                                          | [XPath: teiHeader/fileDesc/publicationStmt/availability/p]    | [If applicable, give the copyright holder(s) of the source text edition.<br>This may also be the source edition of the digital source you use.<br>Multiple copyright holders must be separated by a semicolon.]     |
-| URL of source text edition                  | `<bibl type="originalSource"><br>[...]<br>XXX<br></bibl>`                                                                                                                                        |                                                               | [If applicable.]                                                                                                                                                                                                    |
-| Source critical edition                     | `<bibl type="originalSource">YYY</bibl><br><br><p>Copyright of the critical edition (c) XXX. Cf. <title>YYYY</title></p>`                                                                        | [XPath: teiHeader/fileDesc/publicationStmt/availability/p]    | [If applicable, give the bibliographical information of the source critical edition.<br>This may also be the source edition of the digital source you use.]                                                         |
-| Editor of source critical edition           | `<editor>WWW</editor><br><editor> XXX</editor>`                                                                                                                                                  | [XPath: teiHeader/fileDesc/titleStmt/editor]                  | [If applicable, give the editor(s) of the source critical edition.<br>Give the information as follows: forename surname.<br>Multiple editors must be separated by a semicolon.]                                     |
-| Publication date of source critical edition | /                                                                                                                                                                                                  | /                                                             |                                                                                                                                                                                                                     |
-| Copyright of source critical edition        | `<p>Copyright of the critical edition (c) XXX. Cf. <title>YYYY</title></p>`                                                                                                                      | [XPath: teiHeader/fileDesc/publicationStmt/availability/p]    | [If applicable, give the copyright holder(s) of the source critical edition.<br>This may also be the source edition of the digital source you use.<br>Multiple copyright holders must be separated by a semicolon.] |
-| URL of critical edition                     | `<bibl type="originalSource"><br>[...]<br>XXX<br></bibl>`                                                                                                                                        |                                                               | [If applicable.]                                                                                                                                                                                                    |
-| Digital source                              | `<bibl type="digitalSource"><br><name>XXX</name><br><idno type="URL">YYY</idno><br><availability status="free/restricted"> </availability><br></bibl>`                                           | [XPath: teiHeader/fileDesc/sourceDesc/bibl/name]              | [If applicable.]                                                                                                                                                                                                    |
-| Editor of digital source                    | `<editor>WWW</editor><br><editor> XXX</editor>`                                                                                                                                                  | [XPath: teiHeader/fileDesc/titleStmt/editor]                  | [If applicable, give the editor(s) of the source online edition.<br>Give the information as follows: forename surname.<br>Multiple editors must be separated by a semicolon.]                                       |
-| Copyright of digital source                 | `<p>Copyright of the digital source (c) XXX</p>`                                                                                                                                                 | [XPath: teiHeader/fileDesc/publicationStmt/availability/p]    | [If applicable, give the copyright information of the source online edition.]                                                                                                                                       |
-| URL of digital source                       | `<bibl type="digitalSource"><br><name>XXX</name><br><idno type="URL">YYY</idno><br><availability status="free/restricted"> </availability><br></bibl>`                                           | [XPath: teiHeader/fileDesc/sourceDesc/bibl/idno]              | [If applicable.]                                                                                                                                                                                                    |
-| Availability status                         | `<bibl type="digitalSource"><br><name>XXX</name><br><idno type="URL">YYY</idno><br><availability status="free/restricted"> </availability><br></bibl>`                                           | [XPath: teiHeader/fileDesc/sourceDesc/bibl/availability]      | [If you refer to a digital source, you must give its status.<br>The status can be either “free” or “restricted”.]                                                                                                   |
-| Notes on availability status                | `<availability status="free/restricted"><br><p>ZZZ</p><br></availability>`                                                                                                                       | [XPath: teiHeader/fileDesc/sourceDesc/bibl/availability/p]    | [If applicable.]                                                                                                                                                                                                    |
-| Type of digital source                      | /                                                                                                                                                                                                  | /                                                             | /                                                                                                                                                                                                                   |
-| Transcribed under the supervision of        | `<respStmt><br><resp>Transcribed under the supervision of</resp><br><persName>XXX</persName><br><persName>YYY</persName><br><note>using ZZZ</note>.<br></respStmt>`                              | [XPath: teiHeader/fileDesc/titleStmt/respStmt/persName]       | [If applicable. Multiple supervisors must be separated by a semicolon.]                                                                                                                                             |
-| Transcribed by                              | `<respStmt><br><resp>Transcribed by</resp><br><persName>XXX</persName><br><persName>YYY</persName><br></respStmt>`                                                                               | [XPath: teiHeader/fileDesc/titleStmt/respStmt/persName]       | [If applicable. Multiple transcribers must be separated by a semicolon.]                                                                                                                                            |
-| Transcription software                      | `<respStmt><br><resp>Transcribed under the supervision of</resp><br><persName>XXX</persName><br><persName>YYY</persName><br><note>using ZZZ</note>.<br></respStmt>`                              | [XPath: teiHeader/fileDesc/titleStmt/respStmt/persName]       | [If applicable.]                                                                                                                                                                                                    |
-| Licence-related notes                       | /                                                                                                                                                                                                  | /                                                             | /                                                                                                                                                                                                                   |
-| Acknowledgements                            | `<p>XXX</p>`                                                                                                                                                                                     | [XPath: teiHeader/fileDesc/publicationStmt/availability/p]    | [Here you may thank editors or institutions for the authorisation of the digitisation.]                                                                                                                             |
-| DraCor ID                                   | `<TEI<br>xmlns="http://www.tei-c.org/ns/1.0"<br>xmlns:xi="http://www.w3.org/2001/XInclude"<br>xml:id="neolatXXXXXX"<br>xml:lang="lat">`                                                          |                                                               | [Added by NeoLatDraCor chief editor.]                                                                                                                                                                               |
-| DraCor filename                             |                                                                                                                                                                                                    |                                                               | [Added by NeoLatDraCor chief editor.]                                                                                                                                                                               |
-| Converted to TEI under the supervision of   | `<respStmt><br><resp>Converted to TEI under the supervision of</resp><br><persName>XXX</persName><br><persName>YYY</persName><br></respStmt>`                                                    | [XPath: teiHeader/fileDesc/titleStmt/respStmt/persName]       | [If applicable. Multiple supervisors must be separated by a semicolon.]                                                                                                                                             |
-| Converted to TEI by                         | `<respStmt><br><resp>Converted to TEI by</resp><br><persName>XXX</persName><br><persName>YYY</persName><br></respStmt>`                                                                          |                                                               | [Multiple persons must be separated by a semicolon.]                                                                                                                                                                |
-| Institution                                 | `<authority>XXX</authority>`                                                                                                                                                                     | [XPath: teiHeader/fileDesc/publicationStmt/authority]         | [If applicable.]                                                                                                                                                                                                    |
-| Funding organisation or institution         | `<funder><br><orgName>XXX</orgName><br><name>YYY</name><br></funder>`                                                                                                                            | [XPath: teiHeader/fileDesc/titleStmt/funder/orgName]          | [If applicable.]                                                                                                                                                                                                    |
-| Funding line                                | `<funder><br><orgName>XXX</orgName><br><name>YYY</name><br></funder>`                                                                                                                            | [XPath: teiHeader/fileDesc/titleStmt/funder/name]             | [If applicable.]                                                                                                                                                                                                    |
+<table>
+<thead>
+<tr>
+<th>Metadata type</th>
+<th>XPath<br/>TEI markup</th>
+<th>Comment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Author surname</td>
+<td>
+  <p><code>teiHeader/fileDesc/titleStmt/author/persName/surname</code></p>
+  <pre>&lt;persName xml:lang="lat"&gt;
+  &lt;forename&gt;Georgius&lt;/forename&gt;
+  &lt;surname&gt;Macropedius&lt;/surname&gt;
+&lt;/persName&gt;</pre>
+</td>
+<td>Give the Latin name version.</td>
+</tr>
+<tr>
+<td>Author forename</td>
+<td>
+  <p><code>teiHeader/fileDesc/titleStmt/author/persName/forname</code></p>
+  <pre>&lt;persName xml:lang="lat"&gt;
+  &lt;forename&gt;Georgius&lt;/forename&gt;
+  &lt;surname&gt;Macropedius&lt;/surname&gt;
+&lt;/persName&gt;</pre>
+</td>
+<td>Give the Latin name version.</td>
+</tr>
+<tr>
+<td>Author Wikidata ID</td>
+<td>
+  <p><code>teiHeader/fileDesc/titleStmt/author/idno</code></p>
+  <pre>&lt;idno type=”wikidata”&gt;XXX&lt;/idno&gt;</pre>
+</td>
+<td></td>
+</tr>
+<tr>
+<td>Author GND</td>
+<td>
+  <p><code>teiHeader/fileDesc/titleStmt/author/idno</code></p>
+  <pre>&lt;idno type=”pnd”&gt;XXX&lt;/idno&gt;</pre>
+</td>
+<td></td>
+</tr>
+<tr>
+<td>Work main title</td>
+<td>
+  <p><code>teiHeader/fileDesc/titleStmt/title</code></p>
+  <pre>&lt;title type="main"&gt;XXX&lt;/title&gt;</pre>
+</td>
+<td></td>
+</tr>
+<tr>
+<td>Work subtitle</td>
+<td>
+  <p><code>teiHeader/fileDesc/titleStmt/title</code></p>
+  <pre>&lt;title type="sub"&gt;XXX&lt;/title&gt;</pre>
+</td>
+<td></td>
+</tr>
+<tr>
+<td>Work Wikidata ID</td>
+<td>
+  <p><code>standOff/listRelation/relation</code></p>
+  <pre>&lt;listRelation&gt;
+  &lt;relation name="wikidata"
+    active="https://dracor.org/entity/neolatXXXXXX"
+    passive="https://www.wikidata.org/wiki/<b>YYY</b>"/&gt;
+&lt;/listRelation&gt;</pre>
+</td>
+<td>If applicable.</td>
+</tr>
+<tr>
+<td>Printed</td>
+<td>
+  <p><code>standOff/listEvent/event</code></p>
+  <pre>&lt;listEvent&gt;
+  &lt;event type="print" when="XXXX"&gt; &lt;desc/&gt; &lt;/event&gt;
+  &lt;event type="premiere" when="YYYY"&gt; &lt;desc/&gt; &lt;/event&gt;
+  &lt;event type="written" when="ZZZZ"&gt;&lt;/desc&gt; &lt;/event&gt;
+&lt;/listEvent&gt;</pre>
+</td>
+<td>
+  Give the year of the first print of this author’s version.<br>
+  If the date is not clear, you may specify as follows: “not before AAAA, not after BBBB”.
+</td>
+</tr>
+<tr>
+<td>Written</td>
+<td>
+  <p><code>standOff/listEvent/event</code></p>
+  <pre>&lt;listEvent&gt;
+  &lt;event type="print" when="XXXX"&gt; &lt;desc/&gt; &lt;/event&gt;
+  &lt;event type="premiere" when="YYYY"&gt; &lt;desc/&gt; &lt;/event&gt;
+  &lt;event type="written" when="ZZZZ"&gt;&lt;/desc&gt; &lt;/event&gt;
+&lt;/listEvent&gt;</pre>
+</td>
+<td>If the date is not clear, you may specify as follows: “not before AAAA, not after BBBB”.</td>
+</tr>
+<tr>
+<td>Premiered</td>
+<td>
+  <p><code>standOff/listEvent/event</code></p>
+  <pre>&lt;listEvent&gt;
+  &lt;event type="print" when="XXXX"&gt; &lt;desc/&gt; &lt;/event&gt;
+  &lt;event type="premiere" when="YYYY"&gt; &lt;desc/&gt; &lt;/event&gt;
+  &lt;event type="written" when="ZZZZ"&gt;&lt;/desc&gt; &lt;/event&gt;
+&lt;/listEvent&gt;</pre>
+</td>
+<td>If the date is not clear, you may specify as follows: “not before AAAA, not after BBBB”.</td>
+</tr>
+<tr>
+<td>Prose/verse</td>
+<td></td>
+<td>Accepted values are “prose”, “verse”, or “mixed”.</td>
+</tr>
+<tr>
+<td>Genre</td>
+<td>
+  <p><code>teiHeader/profileDesc/textClass/keywords/term</code></p>
+  <pre>&lt;textClass&gt;
+  &lt;keywords&gt;
+    &lt;term type="genreTitle"&gt;<b>XXX</b>&lt;/term&gt;
+  &lt;/keywords&gt;
+  &lt;classCode scheme="http://www.wikidata.org/entity/"&gt;
+    YYY
+  &lt;/classCode&gt;
+&lt;/textClass&gt;</pre>
+</td>
+<td></td>
+</tr>
+<tr>
+<td>Genre Wikidata ID</td>
+<td>
+  <p><code>teiHeader/profileDesc/textClass/classCode</code></p>
+  <pre>&lt;textClass&gt;
+  &lt;keywords&gt;
+    &lt;term type="genreTitle"&gt;XXX&lt;/term&gt;
+  &lt;/keywords&gt;
+  &lt;classCode scheme="http://www.wikidata.org/entity/"&gt;
+    <b>YYY</b>
+  &lt;/classCode&gt;
+&lt;/textClass&gt;</pre>
+</td>
+<td></td>
+</tr>
+<tr>
+<td>Region</td>
+<td>
+  <pre>&lt;creation&gt;
+  &lt;region&gt;
+    &lt;ref target="https://www.wikidata.org/wiki/YYY"&gt;
+      <b>XXX</b>
+    &lt;/ref&gt;
+  &lt;/region&gt;
+&lt;/creation&gt;</pre></td>
+<td>
+  Give the (historical) region at the time of creation.<br>
+  It should have a Wikidata ID.
+</td>
+</tr>
+<tr>
+<td>Region Wikidata ID</td>
+<td>
+  <p><code>teiHeader/profileDesc/creation/region/ref</code></p>
+  <pre>&lt;creation&gt;
+  &lt;region&gt;
+    &lt;ref target="https://www.wikidata.org/wiki/<b>YYY</b>"&gt;
+      XXX
+    &lt;/ref&gt;
+  &lt;/region&gt;
+&lt;/creation&gt;</pre>
+</td>
+<td></td>
+</tr>
+<tr>
+<td>Associated project in NeoLatDraCor</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Source manuscript</td>
+<td>
+  <p><code>teiHeader/fileDesc/publicationStmt/availability/p</code></p>
+  <pre>&lt;bibl type="originalSource"&gt;YYY&lt;/bibl&gt;
+&lt;p&gt;
+  Copyright of the manuscript (c) XXX. Cf. 
+  &lt;title&gt;YYYY&lt;/title&gt;
+&lt;/p&gt;</pre>
+</td>
+<td>If applicable, give the bibliographical information of the source manuscript.</td>
+</tr>
+<tr>
+<td>Manuscript date</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Copyright of manuscript</td>
+<td>
+  <p><code>teiHeader/fileDesc/publicationStmt/availability/p</code></p>
+  <pre>&lt;p&gt;
+  Copyright of manuscript (c) XXX. Cf. 
+  &lt;title&gt;YYYY&lt;/title&gt;
+&lt;/p&gt;</pre>
+</td>
+<td>
+  If applicable, give the copyright holder(s) of the manuscript.<br>
+  This may be the archive(s) that hold(s) the manuscript.<br>
+  Multiple copyright holders must be separated by a semicolon.</td>
+</tr>
+<tr>
+<td>URL of manuscript</td>
+<td>
+  <pre>&lt;bibl type="originalSource"&gt;
+  [...]
+  XXX
+&lt;/bibl&gt;</pre></td>
+<td>If applicable.</td>
+</tr>
+<tr>
+<td>Source text edition</td>
+<td>
+  <p><code>teiHeader/fileDesc/publicationStmt/availability/p</code></p>
+  <pre>&lt;bibl type="originalSource"&gt;YYY&lt;/bibl&gt;
+
+&lt;p&gt;
+  Copyright of the text edition (c) XXX. Cf.
+  &lt;title&gt;YYYY&lt;/title&gt;
+&lt;/p&gt;</pre>
+</td>
+<td>
+  If applicable, give the bibliographical information of the source text edition.<br>
+  This may also be the source edition of the digital source you use.
+</td>
+</tr>
+<tr>
+<td>Editor of source text edition</td>
+<td>
+  <p><code>teiHeader/fileDesc/titleStmt/editor</code></p>
+  <pre>&lt;editor&gt;UUU&lt;/editor&gt;
+&lt;editor&gt;VVV&lt;/editor&gt;</pre>
+</td>
+<td>
+  If applicable, give the editor(s) of the source text edition.<br>
+  Give the information as follows: forename surname.<br>
+  Multiple editors must be separated by a semicolon.
+</td>
+</tr>
+<tr>
+<td>Publication date of source text edition</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Copyright of source text edition</td>
+<td>
+  <p><code>teiHeader/fileDesc/publicationStmt/availability/p</code></p>
+  <pre>&lt;p&gt;
+  Copyright of the text edition (c) XXX. Cf.
+  &lt;title&gt;YYYY&lt;/title&gt;
+&lt;/p&gt;</pre>
+</td>
+<td>
+  If applicable, give the copyright holder(s) of the source text edition.<br>
+  This may also be the source edition of the digital source you use.<br>
+  Multiple copyright holders must be separated by a semicolon.
+</td>
+</tr>
+<tr>
+<td>URL of source text edition</td>
+<td>
+  <p><code>teiHeader/fileDesc/sourceDesc/bibl</code></p>
+  <pre>&lt;bibl type="originalSource"&gt;
+  [...]
+  XXX
+&lt;/bibl&gt;</pre>
+</td>
+<td>If applicable.</td>
+</tr>
+<tr>
+<td>Source critical edition</td>
+<td>
+  <p><code>teiHeader/fileDesc/publicationStmt/availability/p</code></p>
+  <pre>&lt;bibl type="originalSource"&gt;YYY&lt;/bibl&gt;
+&lt;p&gt;
+  Copyright of the critical edition (c) XXX. Cf.
+  &lt;title&gt;YYYY&lt;/title&gt;
+&lt;/p&gt;</pre>
+</td>
+<td>
+  If applicable, give the bibliographical information of the source critical edition.<br>
+  This may also be the source edition of the digital source you use.
+</td>
+</tr>
+<tr>
+<td>Editor of source critical edition</td>
+<td>
+  <p><code>teiHeader/fileDesc/titleStmt/editor</code></p>
+  <pre>&lt;editor&gt;WWW&lt;/editor&gt;
+&lt;editor&gt; XXX&lt;/editor&gt;</pre>
+</td>
+<td>
+  If applicable, give the editor(s) of the source critical edition.<br>
+  Give the information as follows: forename surname.<br>
+  Multiple editors must be separated by a semicolon.
+</td>
+</tr>
+<tr>
+<td>Publication date of source critical edition</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Copyright of source critical edition</td>
+<td>
+  <p><code>teiHeader/fileDesc/publicationStmt/availability/p</code></p>
+  <pre>&lt;p&gt;
+  Copyright of the critical edition (c) XXX. Cf. 
+  &lt;title&gt;YYYY&lt;/title&gt;
+&lt;/p&gt;</pre>
+</td>
+<td>
+  If applicable, give the copyright holder(s) of the source critical edition.<br>
+  This may also be the source edition of the digital source you use.<br>
+  Multiple copyright holders must be separated by a semicolon.
+</td>
+</tr>
+<tr>
+<td>URL of critical edition</td>
+<td>
+  <pre>&lt;bibl type="originalSource"&gt;
+  [...]
+  XXX
+&lt;/bibl&gt;</pre></td>
+<td>If applicable.</td>
+</tr>
+<tr>
+<td>Digital source</td>
+<td>
+  <p><code>teiHeader/fileDesc/sourceDesc/bibl/name</code></p>
+  <pre>&lt;bibl type="digitalSource"&gt;
+  &lt;name&gt;XXX&lt;/name&gt;
+  &lt;idno type="URL"&gt;YYY&lt;/idno&gt;
+  &lt;availability status="free/restricted"&gt; &lt;/availability&gt;
+&lt;/bibl&gt;</pre>
+</td>
+<td>If applicable.</td>
+</tr>
+<tr>
+<td>Editor of digital source</td>
+<td>
+  <p><code>teiHeader/fileDesc/titleStmt/editor</code></p>
+  <pre>&lt;editor&gt;WWW&lt;/editor&gt;
+&lt;editor&gt; XXX&lt;/editor&gt;</pre>
+</td>
+<td>
+  If applicable, give the editor(s) of the source online edition.<br>
+  Give the information as follows: forename surname.<br>
+  Multiple editors must be separated by a semicolon.
+</td>
+</tr>
+<tr>
+<td>Copyright of digital source</td>
+<td>
+  <p><code>teiHeader/fileDesc/publicationStmt/availability/p</code></p>
+  <pre>&lt;p&gt;Copyright of the digital source (c) XXX&lt;/p&gt;</pre>
+</td>
+<td>If applicable, give the copyright information of the source online edition.</td>
+</tr>
+<tr>
+<td>URL of digital source</td>
+<td>
+  <p><code>teiHeader/fileDesc/sourceDesc/bibl/idno</code></p>
+  <pre>&lt;bibl type="digitalSource"&gt;
+  &lt;name&gt;XXX&lt;/name&gt;
+  &lt;idno type="URL"&gt;YYY&lt;/idno&gt;
+  &lt;availability status="free/restricted"&gt; &lt;/availability&gt;
+&lt;/bibl&gt;</pre>
+</td>
+<td>If applicable.</td>
+</tr>
+<tr>
+<td>Availability status</td>
+<td>
+  <p><code>teiHeader/fileDesc/sourceDesc/bibl/availability</code></p>
+  <pre>&lt;bibl type="digitalSource"&gt;
+  &lt;name&gt;XXX&lt;/name&gt;
+  &lt;idno type="URL"&gt;YYY&lt;/idno&gt;
+  &lt;availability status="free/restricted"&gt; &lt;/availability&gt;
+&lt;/bibl&gt;</pre>
+</td>
+<td>
+  If you refer to a digital source, you must give its status.<br>
+  The status can be either “free” or “restricted”.
+</td>
+</tr>
+<tr>
+<td>Notes on availability status</td>
+<td>
+  <p><code>teiHeader/fileDesc/sourceDesc/bibl/availability/p</code></p>
+  <pre>&lt;availability status="free/restricted"&gt;
+  &lt;p&gt;ZZZ&lt;/p&gt;
+&lt;/availability&gt;</pre>
+</td>
+<td>If applicable.</td>
+</tr>
+<tr>
+<td>Type of digital source</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Transcribed under the supervision of</td>
+<td>
+  <p><code>teiHeader/fileDesc/titleStmt/respStmt/persName</code></p>
+  <pre>&lt;respStmt&gt;
+  &lt;resp&gt;Transcribed under the supervision of&lt;/resp&gt;
+  &lt;persName&gt;XXX&lt;/persName&gt;
+  &lt;persName&gt;YYY&lt;/persName&gt;
+  &lt;note&gt;using ZZZ&lt;/note&gt;.
+&lt;/respStmt&gt;</pre>
+</td>
+<td>If applicable. Multiple supervisors must be separated by a semicolon.</td>
+</tr>
+<tr>
+<td>Transcribed by</td>
+<td>
+  <p><code>teiHeader/fileDesc/titleStmt/respStmt/persName</code></p>
+  <pre>&lt;respStmt&gt;
+  &lt;resp&gt;Transcribed by&lt;/resp&gt;
+  &lt;persName&gt;XXX&lt;/persName&gt;
+  &lt;persName&gt;YYY&lt;/persName&gt;
+&lt;/respStmt&gt;</pre>
+</td>
+<td>If applicable. Multiple transcribers must be separated by a semicolon.</td>
+</tr>
+<tr>
+<td>Transcription software</td>
+<td>
+  <p><code>teiHeader/fileDesc/titleStmt/respStmt/persName</code></p>
+  <pre>&lt;respStmt&gt;
+  &lt;resp&gt;Transcribed under the supervision of&lt;/resp&gt;
+  &lt;persName&gt;XXX&lt;/persName&gt;
+  &lt;persName&gt;YYY&lt;/persName&gt;
+  &lt;note&gt;using ZZZ&lt;/note&gt;.
+&lt;/respStmt&gt;</pre>
+</td>
+<td>If applicable.</td>
+</tr>
+<tr>
+<td>Licence-related notes</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Acknowledgements</td>
+<td>
+  <p><code>teiHeader/fileDesc/publicationStmt/availability/p</code></p>
+  <pre>&lt;p&gt;XXX&lt;/p&gt;</pre>
+</td>
+<td>Here you may thank editors or institutions for the authorisation of the digitisation.</td>
+</tr>
+<tr>
+<td>DraCor ID</td>
+<td>
+  <pre>&lt;TEI
+  xmlns="http://www.tei-c.org/ns/1.0"
+  xml:id="neolatXXXXXX"
+  xml:lang="lat"&gt;</pre>
+</td>
+<td>Added by NeoLatDraCor chief editor.</td>
+</tr>
+<tr>
+<td>DraCor filename</td>
+<td></td>
+<td>Added by NeoLatDraCor chief editor.</td>
+</tr>
+<tr>
+<td>Converted to TEI under the supervision of</td>
+<td>
+  <p><code>teiHeader/fileDesc/titleStmt/respStmt/persName</code></p>
+  <pre>&lt;respStmt&gt;
+  &lt;resp&gt;Converted to TEI under the supervision of&lt;/resp&gt;
+  &lt;persName&gt;XXX&lt;/persName&gt;
+  &lt;persName&gt;YYY&lt;/persName&gt;
+&lt;/respStmt&gt;</pre>
+</td>
+<td>If applicable. Multiple supervisors must be separated by a semicolon.</td>
+</tr>
+<tr>
+<td>Converted to TEI by</td>
+<td>
+  <pre>&lt;respStmt&gt;
+  &lt;resp&gt;Converted to TEI by&lt;/resp&gt;
+  &lt;persName&gt;XXX&lt;/persName&gt;
+  &lt;persName&gt;YYY&lt;/persName&gt;
+&lt;/respStmt&gt;</pre></td>
+<td>Multiple persons must be separated by a semicolon.</td>
+</tr>
+<tr>
+<td>Institution</td>
+<td>
+  <p><code>teiHeader/fileDesc/publicationStmt/authority</code></p>
+  <pre>&lt;authority&gt;XXX&lt;/authority&gt;</pre>
+</td>
+<td>If applicable.</td>
+</tr>
+<tr>
+<td>Funding organisation or institution</td>
+<td>
+  <p><code>teiHeader/fileDesc/titleStmt/funder/orgName</code></p>
+  <pre>&lt;funder&gt;
+  &lt;orgName&gt;XXX&lt;/orgName&gt;
+  &lt;name&gt;YYY&lt;/name&gt;
+&lt;/funder&gt;</pre>
+</td>
+<td>If applicable.</td>
+</tr>
+<tr>
+<td>Funding line</td>
+<td>
+  <p><code>teiHeader/fileDesc/titleStmt/funder/name</code></p>
+  <pre>&lt;funder&gt;
+  &lt;orgName&gt;XXX&lt;/orgName&gt;
+  &lt;name&gt;YYY&lt;/name&gt;
+&lt;/funder&gt;</pre>
+</td>
+<td>If applicable.</td>
+</tr>
+</tbody>
+</table>
