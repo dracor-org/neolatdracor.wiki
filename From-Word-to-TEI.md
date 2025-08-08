@@ -1,10 +1,11 @@
 ## Scope
 This workflow may be used to transform transcribed dramatic text in a .docx file to a TEI file that may be incorporated into NeoLatDraCor. We provide .docx files with transcribed dramatic texts that may be prepared for incorporation into NeoLatDraCor in [this folder](https://github.com/dracor-org/neolatdracor/tree/main/docx).  
+To follow this workflow, work with git locally on your computer, e.g., via the GitHub desktop app.  
 ## Routine
-1. [Fork](https://github.com/dracor-org/neolatdracor/fork) the neolatdracor repository. (You only need to do this once. If you already have a fork, you can skip this step. But make sure your fork is up to date with the upstream repository.)
+1. [Fork](https://github.com/dracor-org/neolatdracor/fork) the neolatdracor repository in the linked GitHub web interface. (You only need to do this once. If you already have a fork, you can skip this step. But make sure your fork is up to date with the upstream repository.)
 1. Choose the .docx file to work on from one of the transcribed texts in [this folder](https://github.com/dracor-org/neolatdracor/tree/main/docx). Make sure to select a .docx file nobody else is working on by checking the current [pull requests](https://github.com/dracor-org/neolatdracor/pulls) to avoid a later merge conflict.
-1. In your fork, create a new branch to work on using the branches menu in the GitHub interface. The branch name should ideally be the same as the file name of the play you will work on, e.g. `dalanthus-dido`. We will call this the topic branch.
-1. Clone your fork and switch to the newly created topic branch.  Please do not work directly on the `main` branch!  
+1. In your fork, create a new branch to work on using the branches menu in the GitHub web interface. The branch name should ideally be the same as the file name of the play you will work on, e.g. `dalanthus-dido`. We will call this the topic branch.
+1. In the GitHub desktop app, clone your fork and switch to the newly created topic branch.  Please do not work directly on the `main` branch!  
 1. Mark up information in the .docx file following the Word Markup Guidelines [in this folder](https://github.com/dracor-org/neolatdracor/tree/main/guidelines). Please follow the guidelines very closely to ensure that the transformation of the marked-up file works properly.
 1. Commit your marked-up .docx file to your topic branch.
 1. Create a pull request from your topic branch in the neolatdracor repo. Name the play you are working on in the pull request title. Make sure the "Allow edits from maintainers" option is checked before you create the pull request. If you are not completely finished yet, you may choose to create a draft pull request. We recommend creating the pull request early to let maintainers and other collaborators know that a document is being worked on.
