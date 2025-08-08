@@ -6,6 +6,7 @@ This wiki includes notes on NeoLatDraCor:
 * [[Central Metadata File]]
   * [[How to maintain the Central Metadata File]]
   * [[Explanations on the Central Metadata File]]
+  * [[How to add a new drama to the Central Metadata File]]
 * Notes on the Subcorpora  
   * Notes on Camerarius digital  
   * Notes on the Jesuit Drama Corpus  
