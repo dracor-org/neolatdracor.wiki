@@ -8,7 +8,10 @@
 </thead>
 <tbody>
 <tr>
-<td>Author surname</td>
+<td>
+  Author surname<br/>
+  <code>authors[].surname</code>
+</td>
 <td>
   <p><code>teiHeader/fileDesc/titleStmt/author/persName/surname</code></p>
   <pre>&lt;persName xml:lang="lat"&gt;
@@ -16,10 +19,16 @@
   &lt;surname&gt;Macropedius&lt;/surname&gt;
 &lt;/persName&gt;</pre>
 </td>
-<td>Give the Latin name version.</td>
+<td>
+  <p>Give the Latin name version.</p>
+  <p>The <code>authors</code> property in YAML is a list and can contain multiple entries.</p>
+</td>
 </tr>
 <tr>
-<td>Author forename</td>
+<td>
+  Author forename<br/>
+  <code>authors[].forename</code>
+</td>
 <td>
   <p><code>teiHeader/fileDesc/titleStmt/author/persName/forname</code></p>
   <pre>&lt;persName xml:lang="lat"&gt;
@@ -30,7 +39,10 @@
 <td>Give the Latin name version.</td>
 </tr>
 <tr>
-<td>Author Wikidata ID</td>
+<td>
+  Author Wikidata ID<br/>
+  <code>authors[].qid</code>
+</td>
 <td>
   <p><code>teiHeader/fileDesc/titleStmt/author/idno</code></p>
   <pre>&lt;idno type=”wikidata”&gt;XXX&lt;/idno&gt;</pre>
@@ -38,7 +50,10 @@
 <td></td>
 </tr>
 <tr>
-<td>Author GND</td>
+<td>
+  Author GND<br/>
+  <code>authors[].gnd</code>
+</td>
 <td>
   <p><code>teiHeader/fileDesc/titleStmt/author/idno</code></p>
   <pre>&lt;idno type=”pnd”&gt;XXX&lt;/idno&gt;</pre>
@@ -46,7 +61,10 @@
 <td></td>
 </tr>
 <tr>
-<td>Work main title</td>
+<td>
+  Work main title<br/>
+  <code>title</code>
+</td>
 <td>
   <p><code>teiHeader/fileDesc/titleStmt/title</code></p>
   <pre>&lt;title type="main"&gt;XXX&lt;/title&gt;</pre>
@@ -54,7 +72,10 @@
 <td></td>
 </tr>
 <tr>
-<td>Work subtitle</td>
+<td>
+  Work subtitle<br/>
+  <code>subtitle</code>
+</td>
 <td>
   <p><code>teiHeader/fileDesc/titleStmt/title</code></p>
   <pre>&lt;title type="sub"&gt;XXX&lt;/title&gt;</pre>
@@ -62,7 +83,10 @@
 <td></td>
 </tr>
 <tr>
-<td>Work Wikidata ID</td>
+<td>
+  Work Wikidata ID<br/>
+  <code>qid</code>
+</td>
 <td>
   <p><code>standOff/listRelation/relation</code></p>
   <pre>&lt;listRelation&gt;
@@ -74,7 +98,10 @@
 <td>If applicable.</td>
 </tr>
 <tr>
-<td>Printed</td>
+<td>
+  Printed<br/>
+  <code>yearPrinted</code>
+</td>
 <td>
   <p><code>standOff/listEvent/event</code></p>
   <pre>&lt;listEvent&gt;
@@ -89,7 +116,10 @@
 </td>
 </tr>
 <tr>
-<td>Written</td>
+<td>
+  Written<br/>
+  <code>yearWritten</code>
+</td>
 <td>
   <p><code>standOff/listEvent/event</code></p>
   <pre>&lt;listEvent&gt;
@@ -101,7 +131,10 @@
 <td>If the date is not clear, you may specify as follows: “not before AAAA, not after BBBB”.</td>
 </tr>
 <tr>
-<td>Premiered</td>
+<td>
+  Premiered<br/>
+  <code>premiered</code>
+</td>
 <td>
   <p><code>standOff/listEvent/event</code></p>
   <pre>&lt;listEvent&gt;
@@ -113,12 +146,18 @@
 <td>If the date is not clear, you may specify as follows: “not before AAAA, not after BBBB”.</td>
 </tr>
 <tr>
-<td>Prose/verse</td>
+<td>
+  Prose/verse<br/>
+  <code>form</code>
+</td>
 <td></td>
 <td>Accepted values are “prose”, “verse”, or “mixed”.</td>
 </tr>
 <tr>
-<td>Genre</td>
+<td>
+  Genre<br/>
+  <code>genre</code>
+</td>
 <td>
   <p><code>teiHeader/profileDesc/textClass/keywords/term</code></p>
   <pre>&lt;textClass&gt;
@@ -133,7 +172,10 @@
 <td></td>
 </tr>
 <tr>
-<td>Genre Wikidata ID</td>
+<td>
+  Genre Wikidata ID<br/>
+  <code>genreQid</code>
+</td>
 <td>
   <p><code>teiHeader/profileDesc/textClass/classCode</code></p>
   <pre>&lt;textClass&gt;
@@ -148,7 +190,10 @@
 <td></td>
 </tr>
 <tr>
-<td>Region</td>
+<td>
+  Region<br/>
+  <code>region</code>
+</td>
 <td>
   <pre>&lt;creation&gt;
   &lt;region&gt;
@@ -163,7 +208,10 @@
 </td>
 </tr>
 <tr>
-<td>Region Wikidata ID</td>
+<td>
+  Region Wikidata ID<br/>
+  <code>regionQid</code>
+</td>
 <td>
   <p><code>teiHeader/profileDesc/creation/region/ref</code></p>
   <pre>&lt;creation&gt;
@@ -177,7 +225,10 @@
 <td></td>
 </tr>
 <tr>
-<td>Associated project in NeoLatDraCor</td>
+<td>
+  Associated project in NeoLatDraCor<br/>
+  <code>project</code>
+</td>
 <td></td>
 <td></td>
 </tr>
@@ -384,7 +435,10 @@
 <td>If applicable.</td>
 </tr>
 <tr>
-<td>Availability status</td>
+<td>
+  Availability status<br/>
+  <code>availability.status</code>
+</td>
 <td>
   <p><code>teiHeader/fileDesc/sourceDesc/bibl/availability</code></p>
   <pre>&lt;bibl type="digitalSource"&gt;
@@ -399,7 +453,10 @@
 </td>
 </tr>
 <tr>
-<td>Notes on availability status</td>
+<td>
+  Notes on availability status<br/>
+  <code>availability.notes</code>
+</td>
 <td>
   <p><code>teiHeader/fileDesc/sourceDesc/bibl/availability/p</code></p>
   <pre>&lt;availability status="free/restricted"&gt;
@@ -414,7 +471,10 @@
 <td></td>
 </tr>
 <tr>
-<td>Transcribed under the supervision of</td>
+<td>
+  Transcribed under the supervision of<br/>
+  <code>transcription.supervisor</code>
+</td>
 <td>
   <p><code>teiHeader/fileDesc/titleStmt/respStmt/persName</code></p>
   <pre>&lt;respStmt&gt;
@@ -427,7 +487,10 @@
 <td>If applicable. Multiple supervisors must be separated by a semicolon.</td>
 </tr>
 <tr>
-<td>Transcribed by</td>
+<td>
+  Transcribed by<br/>
+  <code>transcription.by</code>
+</td>
 <td>
   <p><code>teiHeader/fileDesc/titleStmt/respStmt/persName</code></p>
   <pre>&lt;respStmt&gt;
@@ -439,7 +502,10 @@
 <td>If applicable. Multiple transcribers must be separated by a semicolon.</td>
 </tr>
 <tr>
-<td>Transcription software</td>
+<td>
+  Transcription software<br/>
+  <code>transcription.software</code>
+</td>
 <td>
   <p><code>teiHeader/fileDesc/titleStmt/respStmt/persName</code></p>
   <pre>&lt;respStmt&gt;
@@ -452,12 +518,18 @@
 <td>If applicable.</td>
 </tr>
 <tr>
-<td>Licence-related notes</td>
+<td>
+  Licence-related notes<br/>
+  <code>licenceNotes</code>
+</td>
 <td></td>
 <td></td>
 </tr>
 <tr>
-<td>Acknowledgements</td>
+<td>
+  Acknowledgements<br/>
+  <code>acknowledgements</code>
+</td>
 <td>
   <p><code>teiHeader/fileDesc/publicationStmt/availability/p</code></p>
   <pre>&lt;p&gt;XXX&lt;/p&gt;</pre>
@@ -465,7 +537,10 @@
 <td>Here you may thank editors or institutions for the authorisation of the digitisation.</td>
 </tr>
 <tr>
-<td>DraCor ID</td>
+<td>
+  DraCor ID<br/>
+  <code>id</code>
+</td>
 <td>
   <pre>&lt;TEI
   xmlns="http://www.tei-c.org/ns/1.0"
@@ -475,7 +550,10 @@
 <td>Added by NeoLatDraCor chief editor.</td>
 </tr>
 <tr>
-<td>DraCor filename</td>
+<td>
+  DraCor filename<br/>
+  <code>name</code>
+</td>
 <td></td>
 <td>Added by NeoLatDraCor chief editor.</td>
 </tr>
@@ -502,7 +580,10 @@
 <td>Multiple persons must be separated by a semicolon.</td>
 </tr>
 <tr>
-<td>Institution</td>
+<td>
+  Institution<br/>
+  <code>institution</code>
+</td>
 <td>
   <p><code>teiHeader/fileDesc/publicationStmt/authority</code></p>
   <pre>&lt;authority&gt;XXX&lt;/authority&gt;</pre>
@@ -510,7 +591,10 @@
 <td>If applicable.</td>
 </tr>
 <tr>
-<td>Funding organisation or institution</td>
+<td>
+  Funding organisation or institution<br/>
+  <code>funding.organization</code>
+</td>
 <td>
   <p><code>teiHeader/fileDesc/titleStmt/funder/orgName</code></p>
   <pre>&lt;funder&gt;
@@ -521,7 +605,10 @@
 <td>If applicable.</td>
 </tr>
 <tr>
-<td>Funding line</td>
+<td>
+  Funding line<br/>
+  <code>funding.line</code>
+</td>
 <td>
   <p><code>teiHeader/fileDesc/titleStmt/funder/name</code></p>
   <pre>&lt;funder&gt;
