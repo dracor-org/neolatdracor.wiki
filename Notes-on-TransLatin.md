@@ -30,6 +30,6 @@ Regarding the encoding of speakers, some individual characters are referred to a
 omnes = miles Trojanus and miles Graecus (1.5)  
 paril. = parile(?) = Charilus and Philindus (2.2)  
 
-The epilogue closes with a passage spoken by “omnes”. It is unclear whether this refers to Sigefridus, Genovefa, and Benoni, or to venator I and venator II, additionally. Moreover, this attribution could refer to the group of actors. Thus, this attribution has not been resolved in the TEI file. 
+The epilogue closes with a passage spoken by “omnes”. It is unclear whether this refers to Sigefridus, Genovefa, and Benoni, or to the group of actors. Thus, this attribution has not been resolved in the TEI file. 
 
 _written by Julia Jennifer Beine_
