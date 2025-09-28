@@ -23,7 +23,7 @@ Martinus Caesar: first Helchias, then carnifices (see https://books.google.nl/bo
 ## Notes on Aler’s _Innocentia victrix_ 
 The TransLatin transcription was irregular in some places. For instance, “ß” has been resolved into “s” or “ss” or has been kept as “ß”. Moreover, some ictus have been kept, some have not. Thus, these passages have been revised and now give the version from the source text edition.  
 
-The source text edition gives the information “Milites repetunt: Huc Martiae lauus &c.” (p. 4). This has been resolved in the entire text spoken by the _milites_ in the TEI file.
+The source text edition gives the information “Milites repetunt: Huc Martiae laurus &c.” (p. 4). This has been resolved in the entire text spoken by the _milites_ in the TEI file.
 
 Regarding the encoding of speakers, some individual characters are referred to as a group in the speaker attributions. The dissolution of these groups and descriptions in the speaker information is not always evident and appears to be debatable. Further details can be found in the following list.  
 
