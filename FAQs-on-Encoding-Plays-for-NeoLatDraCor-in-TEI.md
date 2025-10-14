@@ -120,7 +120,7 @@ An example from Macropedius’ *Hecastus*:
  </castList> 
 </div>
 ```
-
+If the list of the dramatis personae is given in columns, provide the individual items in the order in which they are meant to be read (i.e., the first column from top to bottom, then the second from top to bottom, etc.).
 ### How should I encode the role and the role description provided in the list of the dramatis personae?
 The information should be encoded using the elements [&lt;role&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-role.html) and [&lt;roleDesc&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/examples-roleDesc.html) respectively. These elements are part of the element [&lt;castItem&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-castItem.html) which is part of the element [&lt;castList&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-castList.html).  
 An example from Macropedius’ *Hecastus*:  
