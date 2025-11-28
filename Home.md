@@ -14,4 +14,4 @@ This wiki includes notes on NeoLatDraCor:
   * [[Notes on the Macropedius Drama Corpus]]  
   * Notes on Theatrum Neolatinum  
   * [[Notes on TransLatin]]  
-* [[Publications]]
+* [[Publications and Presentations]]
