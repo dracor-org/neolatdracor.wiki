@@ -1,0 +1,7 @@
+# Publications and Presentations
+## Posters
+Beine, Julia Jennifer: Introducing NeoLatDraCor, a Research-Oriented Corpus for the Study of Neo-Latin Drama. 19th Congress of the International Association for Neo-Latin Studies, Aix-Marseille Université, Aix-en-Provence, 18.07.2025. [https://doi.org/10.5281/zenodo.15551942](https://doi.org/10.5281/zenodo.15551942).
+## Presentations
+Beine, Julia Jennifer: Approaches to Building a Digital Neo-Latin Drama Corpus (NeoLatDraCor). Digital Neo-Latin studies: ideas and perspectives, University of Aarhus & Centre for Danish Neo-Latin, Aarhus, 24.–25.09.2025. Presentation slides: [https://doi.org/10.5281/zenodo.17201675](https://doi.org/10.5281/zenodo.17201675).  
+Beine, Julia Jennifer: NeoLatDraCor. DraCor Summit. DraCor Corpora Conference, Freie Universität Berlin and Universität Potsdam, Berlin, 02.09.2025. Presentation slides: [https://doi.org/10.5281/zenodo.17037084](https://doi.org/10.5281/zenodo.17037084).  
+Beine, Julia Jennifer: Building a Digital Neo-Latin Drama Corpus (NeoLatDraCor): Project Insights. 19th Congress of the International Association for Neo-Latin Studies, Aix-Marseille Université, Aix-en-Provence, 15.07.2025. Presentation slides: [https://doi.org/10.5281/zenodo.17007503](https://doi.org/10.5281/zenodo.17007503).  
