@@ -32,4 +32,6 @@ paril. = parile(?) = Charilus and Philindus (2.2)
 
 The epilogue closes with a passage spoken by “omnes”. It is unclear whether this refers to Sigefridus, Genovefa, and Benoni, or to the group of actors. Thus, this attribution has not been resolved in the TEI file. 
 
+The cantus in 1.4 is not clearly attributed to a speaker in the text. However, the list of characters at the beginning of the scene points to the group of _cives_. Thus, this group is encoded as the speaker or singer of the cantus. (Thanks to Jan Bloemendal for discussing this passage.)
+
 _written by Julia Jennifer Beine_
