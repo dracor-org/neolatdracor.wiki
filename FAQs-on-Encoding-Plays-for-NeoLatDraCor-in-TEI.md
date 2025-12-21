@@ -58,7 +58,7 @@ An example from Macropedius’ *Hecastus*:
 </sourceDesc>
 ```
 ### How should I encode the information on the printed edition on which the digital version of the text is based which is the basis for the TEI file?
-The information should be encoded using the element [&lt;bibl type="originalSource"&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-bibl.html). This element is part of [&lt;sourceDesc&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-sourceDesc.html). This specification may follow the element &lt;bibl type="digitalSource".  
+The information should be encoded using the element [&lt;bibl type="originalSource"&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-bibl.html). This element is part of [&lt;sourceDesc&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-sourceDesc.html). This specification may follow the element &lt;bibl type="digitalSource"&gt;.  
 ### The TEI file I am preparing is directly based on a printed text edition. I do not use another digital version of the text. How should I encode the information on the printed text edition on which the TEI file is based?
 The information should be encoded using the element [&lt;bibl type="originalSource"&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-bibl.html). This element is part of [&lt;sourceDesc&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-sourceDesc.html).  
 Note that any (edited) text to be published in NeoLatDraCor must be in the public domain or that the copyright owner(s) of the text edition must have granted permission for its publication under the [CC0 licence](https://creativecommons.org/publicdomain/zero/1.0/).  
@@ -70,7 +70,7 @@ Most importantly, a speaker ID is assigned to all speaking characters included i
 The ID should be assigned by adding the attribute [xml:id](https://tei-c.org/release/doc/tei-p5-doc/en/html/ref-att.global.html#tei_att.xml-id) to the elements [&lt;person&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-person.html) or [&lt;personGrp&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-personGrp.html).  
 The ID should be in lowercase and must not contain spaces. Spaces may be substituted by underscores.  
 ### In the dramatic text, different names are used for a speaking character. How should I encode this information?
-While only one ID is assigned to such character, the different names may be listed in the element [&lt;persName&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-persName.html), e.g.:
+While only one ID is assigned to such a character, the different names may be listed in the element [&lt;persName&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-persName.html), e.g.:
 ```xml
 <person xml:id="panocnus" sex="MALE" role="servus">
  <persName>Panocnus/servus/famulus</persName>
@@ -82,14 +82,15 @@ Encode character groups using the element [&lt;personGrp&gt;](https://www.tei-c.
 Encode the sex of a character or character group by adding the attribute [sex](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-person.html#tei_att.sex) to the elements [&lt;person&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-person.html) or [&lt;personGrp&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-personGrp.html).  
 ### How may I encode stock characters?
 Encode stock characters by adding the attribute [role](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-person.html#tei_att.role) to the elements [&lt;person&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-person.html) or [&lt;personGrp&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-personGrp.html), e.g.:
-```xml
+```
 <person xml:id="daetrus" sex="MALE" role="coquus">
   <persName>Daetrus</persName>
 </person>
-```
+```  
+Generally, the name of a stock character role is taken from the information given in the paratexts of a drama (see below on the role descriptions).
 
 ### How should I sort the attributes to the elements &lt;person&gt; or &lt;personGrp&gt;?
-The attributes should be sorted as follows: xml:id, sex, type. Note that the first attribute is necessary for the validation of the TEI file against the DraCor schema while the other two are optional.  
+The attributes should be sorted as follows: xml:id, sex, role. Note that the first attribute is necessary for the validation of the TEI file against the DraCor schema while the other two are optional.  
 ## FAQs on Encoding the Preceding Paratexts of a Dramatic Text
 The questions and answers in this subsection pertain to the superordinated element [&lt;front&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-front.html).  
 ### How should I encode paratexts that precede the actual dramatic text?
@@ -128,10 +129,12 @@ An example from Macropedius’ *Hecastus*:
 </castItem>
 ```
 ### What is the difference between the elements &lt;castList&gt; and &lt;listPerson&gt;?
-The element [&lt;castList&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-castList.html) contains the list of the dramatis personae as printed in the text. The element [&lt;listPerson&gt;](https://tei-c.org/release/doc/tei-p5-doc/en/html/ref-listPerson.html) contains all the speaking characters in the drama. Consequently, the information in both elements may differ. For illustration, if the list of the dramatis personae includes characters that do not speak in the drama, those will be excluded from the element &lt;listPerson&gt;. The distinction between the two elements may also be discerned through their respective attributions. The element &lt;listPerson&gt; is part of the element [&lt;teiHeader&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-teiHeader.html), which encompasses metadata and similar information, the element &lt;castList&gt; is part of the element [&lt;front&gt;] (https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-front.html), which encompasses paratexts preceding the dramatic text.  
+The element [&lt;castList&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-castList.html) contains the list of the dramatis personae as printed in the text. The element [&lt;listPerson&gt;](https://tei-c.org/release/doc/tei-p5-doc/en/html/ref-listPerson.html) contains all the speaking characters in the drama. Consequently, the information in both elements may differ. For illustration, if the list of the dramatis personae includes characters that do not speak in the drama, those will be excluded from the element &lt;listPerson&gt;. The distinction between the two elements may also be discerned through their respective attributions. The element &lt;listPerson&gt; is part of the element [&lt;teiHeader&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-teiHeader.html), which encompasses metadata and similar information, the element &lt;castList&gt; is part of the element [&lt;front&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-front.html), which encompasses paratexts preceding the dramatic text.  
 Moreover, a speaker ID is assigned to all speaking characters included in the element &lt;listPerson&gt;. When encoding the dramatic text itself, this ID is used to link the character speeches to the respective character. This ensures that the character speech is always assigned to the correct character, regardless of whether the speaker information in the text is missing, misspelt, or similar.  
 ### How should I encode the prologue?
-The prologue should be encoded using the element [&lt;div&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-div.html) and adding the attribute [&lt;type&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-att.typed.html#tei_att.type): &lt;div type="prologue"&gt;.
+The prologue should be encoded using the element [&lt;prologue&gt;](https://tei-c.org/release/doc/tei-p5-doc/en/html/ref-prologue.html).
+### How should I encode the epilogue?
+The prologue should be encoded using the element [&lt;epilogue&gt;](https://tei-c.org/release/doc/tei-p5-doc/en/html/ref-epilogue.html).
 ## FAQs on Encoding the Dramatic Text
 The questions and answers in this subsection pertain to the superordinated element [&lt;body&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-front.html).  
 ### How should I encode stage directions?
