@@ -82,7 +82,7 @@ Encode character groups using the element [&lt;personGrp&gt;](https://www.tei-c.
 Encode the sex of a character or character group by adding the attribute [sex](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-person.html#tei_att.sex) to the elements [&lt;person&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-person.html) or [&lt;personGrp&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-personGrp.html).  
 ### How may I encode stock characters?
 Encode stock characters by adding the attribute [role](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-person.html#tei_att.role) to the elements [&lt;person&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-person.html) or [&lt;personGrp&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-personGrp.html), e.g.:
-```
+```xml
 <person xml:id="daetrus" sex="MALE" role="coquus">
   <persName>Daetrus</persName>
 </person>
