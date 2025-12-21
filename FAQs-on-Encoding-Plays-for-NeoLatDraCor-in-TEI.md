@@ -99,15 +99,13 @@ The letter of dedication should be encoded using the element [&lt;div&gt;](https
 ### How should I encode the letter to the reader or the preface?
 The letter to the reader or the preface should be encoded using the element [&lt;div&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-div.html) and adding the attribute [&lt;type&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-att.typed.html#tei_att.type): &lt;div type="preface"&gt;. This element is part of the element [&lt;front&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-front.html).  
 ### How should I encode the argumentum or perioche?
-The argumentum or perioche should be encoded using the element [\<argument\>](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-argument.html). This element is part of the element [&lt;front&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-front.html).  
+The argumentum or perioche should be encoded using the element [&lt;argument&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-argument.html). This element is part of the element [&lt;front&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-front.html).  
 ### How should I encode the list of the dramatis personae?
-The list of the dramatis personae should be encoded using the element [&lt;div&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-div.html) and adding the attribute [&lt;type&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-att.typed.html#tei_att.type): &lt;div type="Dramatis_Personae"&gt;. This element is part of the element [&lt;front&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-front.html).  
-Within the element &lt;div type="Dramatis_Personae"&gt;, the list of the dramatis personae should be encoded using the element [&lt;castList&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-castList.html).  
+The list of the dramatis personae should be encoded using the element [&lt;castList&gt;](https://tei-c.org/release/doc/tei-p5-doc/de/html/ref-castList.html). This element is part of the element [&lt;front&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-front.html).    
 An example from Macropedius’ *Hecastus*:
 
 ```xml
-<div type="Dramatis_Personae">
- <castList>
+<castList>  
  <pb n="fol. b4r"/>
  <head>
    <lb/>PERSONAE DRAMATIS,<lb/> seu fabulae interlocutores.</head>
@@ -118,7 +116,6 @@ An example from Macropedius’ *Hecastus*:
    </castItem>
 […] 
  </castList> 
-</div>
 ```
 If the list of the dramatis personae is given in columns, provide the individual items in the order in which they are meant to be read (i.e., the first column from top to bottom, then the second from top to bottom, etc.).
 ### How should I encode the role and the role description provided in the list of the dramatis personae?
