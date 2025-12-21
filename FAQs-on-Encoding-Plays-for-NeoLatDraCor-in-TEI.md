@@ -1,9 +1,9 @@
 This collection of frequently asked questions (FAQs) has been compiled from enquiries raised in introductory courses on encoding Greek and Neo-Latin texts in TEI at the Ruhr University Bochum and the Free University Berlin since 2021. Thanks to all course participants who have thus contributed to this collection. The FAQs may be further augmented by the working groups involved in building NeoLatDraCor.  
 ## General FAQs
-### Where may I find the encoding guidelines for the DraCor infrastructure in general?
+### Where may I find the encoding guidelines for DraCor TEI files in general?
 All elements used for encoding the plays for DraCor can be found in the DraCor ODD, which includes explanations and examples:  
-DraCor (ed.): DraCor ODD. 15.12.2023. [https://www.dracor.org/doc/odd]( https://www.dracor.org/doc/odd) (last access on 02.05.2024).  
-DraCor (ed.): DraCor ODD. 28.01.2024. [https://github.com/dracor-org/dracor-schema/blob/main/dracor.odd](https://github.com/dracor-org/dracor-schema/blob/main/dracor.odd). (last access on 02.05.2024).  
+DraCor (ed.): DraCor ODD. 15.12.2023. [https://www.dracor.org/doc/odd]( https://www.dracor.org/doc/odd) (last access on 21.12.2025).  
+DraCor (ed.): DraCor ODD. 12.12.2025. [https://github.com/dracor-org/dracor-schema/blob/main/dracor.odd](https://github.com/dracor-org/dracor-schema/blob/main/dracor.odd). (last access on 21.12.2025).  
 ### Which characters must be represented by an entity reference in the TEI file?
 Refer to the following table:  
 | meaning      | character | character entity |  
@@ -36,7 +36,18 @@ For instance, if the TEI file has been encoded by students as part of a teaching
 <persName>name of the student</persName>
 </respStmt>
 ```
-
+### How should I encode funding information?
+If you encode the TEI file in the context of a funded research project, you may include this information in the [&lt;funder&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-funder.html) element. This element is part of [&lt;titleStmt&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-titleStmt.html). An example from Menander’s _Dyskolos_ (GreekDraCor):  
+```xml
+        <funder>
+          <orgName>Ruhr University Bochum</orgName>
+          <name>Forschendes Lernen</name>
+          <ref target="https://uni.ruhr-uni-bochum.de/de/forschendes-lernen-0">Funding Line</ref>
+          <name>Digitales Lernen in der Philologie</name>
+          <ref target="https://www.dekphil.ruhr-uni-bochum.de/dekphil/digitalelehre/digiphil.html.de">Funding Line</ref>
+        </funder>
+```
+Please note that you may only include funding information directly related to creating the TEI file.  
 ### How should I encode the information on the digital version of the dramatic text on which the TEI file is based?
 The information should be encoded using the element [&lt;bibl type="digitalSource"&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-bibl.html). This element is part of [&lt;sourceDesc&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-sourceDesc.html).  
   
