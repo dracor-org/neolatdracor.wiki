@@ -2,7 +2,7 @@ This collection of frequently asked questions (FAQs) has been compiled from enqu
 ## General FAQs
 ### Where may I find the encoding guidelines for DraCor TEI files in general?
 All elements used for encoding the plays for DraCor can be found in the DraCor ODD, which includes explanations and examples:  
-DraCor (ed.): DraCor ODD. 23.10.2024. Version 1.1.0 [https://www.dracor.org/doc/odd]( https://www.dracor.org/doc/odd) (last access on 21.12.2025).  
+DraCor (ed.): DraCor ODD. 23.10.2024. Version 1.1.0. [https://www.dracor.org/doc/odd]( https://www.dracor.org/doc/odd) (last access on 21.12.2025).  
 DraCor (ed.): DraCor ODD. 12.12.2025. [https://github.com/dracor-org/dracor-schema/blob/main/dracor.odd](https://github.com/dracor-org/dracor-schema/blob/main/dracor.odd). (last access on 21.12.2025).  
 ### Which characters must be represented by an entity reference in the TEI file?
 Refer to the following table:  
