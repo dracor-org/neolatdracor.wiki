@@ -239,7 +239,10 @@ Encode the verse number by adding the attribute [n](https://www.tei-c.org/releas
 The attributes should be sorted alphabetically. An example from Macropedius’ _Hecastus_:  
 ```xml
 <l n="140" part="I">Tractandi erunt.</l>
-```
+```  
+### How should I encode text parts written in a language other than Neo-Latin?  
+A play may feature words, speeches or entire scenes in a language other than Neo-Latin. To encode this information, proceed as follows. Add the [xml:lang](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-att.global.html#tei_att.xml-lang) attribute to the highest possible element, e.g. a &lt;sp&gt; or &lt;div&gt; element.  
+If there is no element to add the xml:lang attribute to, use the [&lt;foreign&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-foreign.html) tag to mark up the respective word or passage. This case may apply to single words or sentences within a speech, stage direction, or similar. The &lt;foreign&gt; element is used to mark up words or passages in another language. For words or passages in a dialect other than the main language of a play, use the [&lt;distinct&gt;](https://www.tei-c.org/Vault/P5//1.3.0/doc/tei-p5-doc/de/html/ref-distinct.html) element.
 ## FAQs on Encoding Information Added by the Editor of a Critical Edition
 Note that the TEI files in DraCor do not include a critical apparatus. However, the dramatic text given in a (printed) text edition itself might include critical indicators or comments added by the editor. In this case, the information is included in the TEI file. Further details can be found below.
 ### How should I encode information inserted into the text by the editor(s) of the text edition on which the TEI file is based?
