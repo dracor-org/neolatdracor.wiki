@@ -70,7 +70,7 @@ Most importantly, a speaker ID is assigned to all speaking characters included i
 The ID should be assigned by adding the attribute [xml:id](https://tei-c.org/release/doc/tei-p5-doc/en/html/ref-att.global.html#tei_att.xml-id) to the elements [&lt;person&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-person.html) or [&lt;personGrp&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-personGrp.html).  
 The ID should be in lowercase and must not contain spaces. Spaces may be substituted by underscores.  
 ### In the dramatic text, different names are used for a speaking character. How should I encode this information?
-While only one ID is assigned to such a character, the different names may be listed in the element [&lt;persName&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-persName.html), e.g.:
+While only one ID is assigned to such a character, the different names may be listed in the element [&lt;persName&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-persName.html). An example from Macropedius’ _Hecastus_:  
 ```xml
 <person xml:id="panocnus" sex="MALE" role="servus">
  <persName>Panocnus/servus/famulus</persName>
@@ -81,7 +81,7 @@ Encode character groups using the element [&lt;personGrp&gt;](https://www.tei-c.
 ### How should I encode the sex of a speaking character or character group in the element &lt;listPerson&gt;?
 Encode the sex of a character or character group by adding the attribute [sex](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-person.html#tei_att.sex) to the elements [&lt;person&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-person.html) or [&lt;personGrp&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-personGrp.html).  
 ### How may I encode stock characters?
-Encode stock characters by adding the attribute [role](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-person.html#tei_att.role) to the elements [&lt;person&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-person.html) or [&lt;personGrp&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-personGrp.html), e.g.:
+Encode stock characters by adding the attribute [role](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-person.html#tei_att.role) to the elements [&lt;person&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-person.html) or [&lt;personGrp&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-personGrp.html). An example from Macropedius’ _Hecastus_:
 ```xml
 <person xml:id="daetrus" sex="MALE" role="coquus">
   <persName>Daetrus</persName>
@@ -94,13 +94,13 @@ The attributes should be sorted as follows: xml:id, sex, role. Note that the fir
 ## FAQs on Encoding the Preceding Paratexts of a Dramatic Text
 The questions and answers in this subsection pertain to the superordinated element [&lt;front&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-front.html).  
 ### How should I encode paratexts that precede the actual dramatic text?
-The preceding paratexts should be encoded using the element [&lt;front&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-front.html). Such paratexts may include but are not limited to, the following: title(s), epigraph, imprint, dedication, letter of dedication, letter to the reader, preface, list of the dramatis personae, argumentum, or perioche.  
+The preceding paratexts should be encoded using the element [&lt;front&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-front.html). Such paratexts may include but are not limited to, the following: title(s), epigraph, imprint, dedication, letter of dedication, letter to the reader, preface, list of the dramatis personae, _argumentum_, or perioche.  
 ### How should I encode the letter of dedication?
 The letter of dedication should be encoded using the element [&lt;div&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-div.html) and adding the attribute [&lt;type&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-att.typed.html#tei_att.type): &lt;div type="dedication"&gt;. This element is part of the element [&lt;front&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-front.html).  
 ### How should I encode the letter to the reader or the preface?
 The letter to the reader or the preface should be encoded using the element [&lt;div&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-div.html) and adding the attribute [&lt;type&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-att.typed.html#tei_att.type): &lt;div type="preface"&gt;. This element is part of the element [&lt;front&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-front.html).  
 ### How should I encode the argumentum or perioche?
-The argumentum or perioche should be encoded using the element [&lt;argument&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-argument.html). This element is part of the element [&lt;front&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-front.html).  
+The argumentum or perioche should be encoded using the element [&lt;argument&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-argument.html). This element is part of the element [&lt;front&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-front.html).    
 ### How should I encode the list of the dramatis personae?
 The list of the dramatis personae should be encoded using the element [&lt;castList&gt;](https://tei-c.org/release/doc/tei-p5-doc/de/html/ref-castList.html). This element is part of the element [&lt;front&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-front.html).    
 An example from Macropedius’ *Hecastus*:
@@ -118,7 +118,7 @@ An example from Macropedius’ *Hecastus*:
 […] 
  </castList> 
 ```
-If the list of the dramatis personae is given in columns, provide the individual items in the order in which they are meant to be read (i.e., the first column from top to bottom, then the second from top to bottom, etc.).
+If the list of the dramatis personae is given in columns, provide the individual items in the order in which they are meant to be read (i.e. the first column from top to bottom, then the second from top to bottom, etc.).
 ### How should I encode the role and the role description provided in the list of the dramatis personae?
 The information should be encoded using the elements [&lt;role&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-role.html) and [&lt;roleDesc&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/examples-roleDesc.html) respectively. These elements are part of the element [&lt;castItem&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-castItem.html) which is part of the element [&lt;castList&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-castList.html).  
 An example from Macropedius’ *Hecastus*:  
@@ -142,7 +142,29 @@ Stage directions should be encoded using the element [&lt;stage&gt;](https://www
 ### How should I encode the text passage at the beginning of each scene which lists all the characters appearing in the respective scene?
 The information should be encoded using the element [&lt;stage&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/de/html/ref-stage.html).  
 ### How should I encode the information about the metre at the beginning of a scene?
-The information should be encoded using the element [&lt;stage&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/de/html/ref-stage.html).  
+The information should be encoded using the element [&lt;stage&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/de/html/ref-stage.html). 
+### How should I encode an _argumentum_ at the beginning of a scene?  
+Some dramas not only give an _argumentum_ before the beginning of the dramatic text, but also at the beginning of each act and/or scene. This type of _argumentum_ is also encoded using the element [&lt;argument&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-argument.html). An example from Aler’s _Innocentia victrix_:  
+```xml
+<div type="act" n="1">
+  <pb n="3"/>
+  <head>ACTUS I</head>
+  <argument>
+    <p>Hinc Sigefridus redux à suis cum plausu excipitur; indè Genovefa in eremo
+    exhibetur.</p>
+  </argument>
+    <div type="scene" n="1">
+    <head>SCENA I.</head>
+    <argument>
+      <p>Sigefridus, devictis Mauris, redux; jam proximus aulae suae, cum Milite suo
+      triumphum ob reportatam victoriam celebrat.</p>
+    </argument>
+[...]
+    </div>
+[...]
+</div>
+```
+  
 ### How should I encode illustrations and sheets of music interspersed in the dramatic text?
 Illustrations and sheets of music are not included in the TEI file. Their omission is indicated using the element [&lt;gap&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-gap.html) and adding the attribute [reason](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-gap.html#tei_att.reason).  
 An example from Macropedius’ *Hecastus*:  
@@ -151,7 +173,7 @@ An example from Macropedius’ *Hecastus*:
 ```
 ### How should I encode page numbers of the text edition or the editio princeps?
 The page numbers should be encoded using the element [&lt;pb&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-pb.html) at the page beginning.  
-### How should I encode a verse spoken by more than one character (i.e., an antilabe)?
+### How should I encode a verse spoken by more than one character (i.e. an antilabe)?
 Encode an antilabe by adding the attribute [part](https://tei-c.org/release/doc/tei-p5-doc/de/html/ref-att.fragmentable.html) to the element [&lt;l&gt;](https://tei-c.org/release/doc/tei-p5-doc/de/html/ref-l.html).  
 An example from Macropedius’ *Hecastus*:  
 ```xml
@@ -214,7 +236,7 @@ Note: “Libe.” is the abbreviation for “Liberi”, children, both of which 
 ### How should I encode the verse number?
 Encode the verse number by adding the attribute [n](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-att.global.html#tei_att.n) to the element [&lt;l&gt;](https://tei-c.org/release/doc/tei-p5-doc/de/html/ref-l.html).  
 ### If one element has more than one attribute, which of these should be mentioned first?
-The attributes should be sorted alphabetically, e.g.:  
+The attributes should be sorted alphabetically. An example from Macropedius’ _Hecastus_:  
 ```xml
 <l n="140" part="I">Tractandi erunt.</l>
 ```
