@@ -1,4 +1,4 @@
-This collection of frequently asked questions (FAQs) has been compiled from enquiries raised in introductory courses on encoding Greek and Neo-Latin texts in TEI at the Ruhr University Bochum and the Free University Berlin since 2021. Thanks to all course participants who have thus contributed to this collection. The FAQs may be further augmented by the working groups involved in building NeoLatDraCor.  
+This collection of frequently asked questions (FAQs) has been compiled from enquiries raised in introductory courses on encoding Greek and Neo-Latin texts in TEI at the Ruhr University Bochum and the Freie Universität Berlin since 2021. Thanks to all course participants who have thus contributed to this collection. The FAQs may be further augmented by the working groups involved in building NeoLatDraCor.  
 ## General FAQs
 ### Where may I find the encoding guidelines for DraCor TEI files in general?
 All elements used for encoding the plays for DraCor can be found in the DraCor ODD, which includes explanations and examples:  
