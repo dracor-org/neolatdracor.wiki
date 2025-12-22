@@ -53,23 +53,30 @@ The information should be encoded using the element [&lt;bibl type="digitalSourc
   
 The availability of the digital version of the dramatic text should be specified using the element [&lt;availability&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-availability.html).  
 Note that any text and/or digital version of said text to be published in NeoLatDraCor must be in the public domain or that the copyright owner(s) of the text or its digital version must have granted permission for its publication under the [CC0 licence](https://creativecommons.org/publicdomain/zero/1.0/).  
-  
-An example from Macropedius’ *Hecastus*:
-```xml
-<sourceDesc>
- <bibl type="digitalSource">
-   <name>Census Nederlands Toneel (Ceneton)</name>
-   <idno type="URL">
-     https://www.let.leidenuniv.nl/Dutch/Ceneton/MacropediusHecastus1552.html
-   </idno>
-   <availability status="free">
-     <p>The editions in the website edited by Antonius Harmsen (Leiden University) are public domain. See https://www.let.leidenuniv.nl/Dutch/Canonisations.html</p>
-    </availability>
- </bibl>
-</sourceDesc>
-```
 ### How should I encode the information on the printed edition on which the digital version of the text is based which is the basis for the TEI file?
 The information should be encoded using the element [&lt;bibl type="originalSource"&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-bibl.html). This element is part of [&lt;sourceDesc&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-sourceDesc.html). This specification may follow the element &lt;bibl type="digitalSource"&gt;.  
+An example from Macropedius’ *Hecastus*:
+```xml
+         <sourceDesc>
+            <bibl type="digitalSource">
+               <ref
+                  target="https://www.let.leidenuniv.nl/Dutch/Ceneton/MacropediusHecastus1552.html"
+                  >Census Nederlands Toneel (Ceneton)</ref>
+               <availability status="free">
+                  <p>The editions in the website edited by Antonius Harmsen (Leiden University) are
+                     public domain. See https://www.let.leidenuniv.nl/Dutch/Canonisations.html</p>
+               </availability>
+               <bibl type="originalSource">
+                  <author>Georgius Macropedius</author> : <title>Hecastus</title>. In: <author>Henk
+                     Giebels</author> , <author>Frans Slits</author>: <title level="m">Georgius
+                     Macropedius 1487 - 1558. Leven en werken van een Brabantse humanist</title> .
+                     <pubPlace>Tilburg</pubPlace> : <publisher>Stichting Zuidelijk Historisch
+                     Contact Tilburg</publisher>
+                  <date>2005</date> , <biblScope unit="CD-ROM">De komedies van Macropedius. Latijnse
+                     tekst van Omnes Fabulae Comicae</biblScope> . </bibl>
+            </bibl>
+         </sourceDesc>
+```
 ### The TEI file I am preparing is directly based on a printed text edition. I do not use another digital version of the text. How should I encode the information on the printed text edition on which the TEI file is based?
 The information should be encoded using the element [&lt;bibl type="originalSource"&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-bibl.html). This element is part of [&lt;sourceDesc&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-sourceDesc.html).  
 Note that any (edited) text to be published in NeoLatDraCor must be in the public domain or that the copyright owner(s) of the text edition must have granted permission for its publication under the [CC0 licence](https://creativecommons.org/publicdomain/zero/1.0/).  
