@@ -86,7 +86,7 @@ The distinction between the two elements may also be discerned through their res
 Most importantly, a speaker ID is assigned to all speaking characters included in the element &lt;listPerson&gt;. When encoding the dramatic text itself, this ID is used to link the speeches to the respective speaking characters. This ensures that a speech is always assigned to the correct character, regardless of whether the speaker information in the text is missing, misspelt, or similar.  
 ### How should I assign an ID to a speaking character or character group?
 The ID should be assigned by adding the attribute [xml:id](https://tei-c.org/release/doc/tei-p5-doc/en/html/ref-att.global.html#tei_att.xml-id) to the elements [&lt;person&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-person.html) or [&lt;personGrp&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-personGrp.html).  
-The ID should be in lowercase and must not contain spaces. Spaces may be substituted by underscores.  
+The ID should be in lowercase and must not contain spaces. Spaces may be substituted by hyphens.  
 ### In the dramatic text, different names are used for a speaking character. How should I encode this information?
 While only one ID is assigned to such a character, the different names may be listed in the element [&lt;persName&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-persName.html). An example from Macropedius’ _Hecastus_:  
 ```xml
