@@ -3,7 +3,7 @@ This wiki includes notes on NeoLatDraCor:
   * [[Encoding Workflow with the DraCor oXygen Framework]]
   * [[From Word to TEI]]
 * [[FAQs on Encoding Plays for NeoLatDraCor in TEI]]  
-  * [[Overview of encoded character types]]
+  * [[Overview of Encoded Character Types]]
 * [[Central Metadata File]]
   * [[Explanations on the Central Metadata File]]
   * [[How to add a new entry to the Central Metadata File]]
