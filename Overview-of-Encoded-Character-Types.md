@@ -1,6 +1,8 @@
 * actor - actor
+* advocatus - lawyer
 * allegoria - allegorical character
 * ancilla - female slave (=serva)
+* carnifex - hangman
 * caupo - innkeeper
 * chorus - chorus
 * claviger - keybearer
@@ -11,6 +13,7 @@
 * didascalus - teacher
 * discipulus - male pupil
 * domina - female slave owner or lady of the house 
+* famulus - male servant
 * filius - son
 * grex - group of actors
 * iudex - judge
@@ -24,11 +27,14 @@
 * nuncius - messenger
 * pastor - pastor (=priest)
 * pastor-shepherd - shepherd
+* pater - father
 * praeco - herald
 * prologus - prologue speaker
+* propheta - prophet
 * puer - son or young male servant
 * rustica - female peasant
 * serva - female slave (=ancilla)
 * servus - male slave
+* spectator - spectator
 * uxor - wife
 * villanus - male peasant
