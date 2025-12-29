@@ -1,12 +1,14 @@
 * actor - actor
 * advocatus - lawyer
-* allegoria - allegorical character
+* allegoria - allegorical character, including personification
+* amicus - male friend
 * ancilla - female slave (=serva)
 * carnifex - hangman
 * caupo - innkeeper
 * chorus - chorus
 * claviger - keybearer
-* coquus - cook
+* cognatus - male relative
+* coquus - male cook
 * dea - goddess
 * deus - god
 * diabolus - devil
@@ -16,25 +18,25 @@
 * famulus - male servant
 * filius - son
 * grex - group of actors
-* iudex - judge
-* legatus - legate
-* leno - pimp
-* libertus - freedman
-* lorarius - slave-enforcer
+* iudex - male judge
+* legatus - male legate
+* leno - male pimp
+* libertus - male freedman
+* lorarius - male slave-enforcer
 * maritus - husband
 * mater - mother
-* morio - fool
-* nuncius - messenger
-* pastor - pastor (=priest)
-* pastor-shepherd - shepherd
+* morio - male fool
+* nuncius - male messenger
+* pastor - male pastor (=priest)
+* pastor-shepherd - male shepherd
 * pater - father
-* praeco - herald
+* praeco - male herald
 * prologus - prologue speaker
-* propheta - prophet
+* propheta - male prophet
 * puer - son or young male servant
 * rustica - female peasant
 * serva - female slave (=ancilla)
 * servus - male slave
-* spectator - spectator
+* spectator - male spectator
 * uxor - wife
 * villanus - male peasant
