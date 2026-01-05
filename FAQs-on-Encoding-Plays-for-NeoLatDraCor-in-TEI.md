@@ -117,8 +117,8 @@ The preceding paratexts should be encoded using the element [&lt;front&gt;](http
 The letter of dedication should be encoded using the element [&lt;div&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-div.html) and adding the attribute [&lt;type&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-att.typed.html#tei_att.type): &lt;div type="dedication"&gt;. This element is part of the element [&lt;front&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-front.html).  
 ### How should I encode the letter to the reader or the preface?
 The letter to the reader or the preface should be encoded using the element [&lt;div&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-div.html) and adding the attribute [&lt;type&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-att.typed.html#tei_att.type): &lt;div type="preface"&gt;. This element is part of the element [&lt;front&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-front.html).  
-### How should I encode the argumentum or perioche?
-The argumentum or perioche should be encoded using the element [&lt;argument&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-argument.html). This element is part of the element [&lt;front&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-front.html).    
+### How should I encode the _argumentum_ or perioche?
+The _argumentum_ or perioche should be encoded using the element [&lt;argument&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-argument.html). This element is part of the element [&lt;front&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-front.html). If the element [&lt;argument&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-argument.html) is not allowed at a certain position, use the element [&lt;div&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-div.html) and add the attribute [type](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-att.typed.html#tei_att.type): &lt;div type="argument"&gt;. This element is part of the element [&lt;front&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-front.html).    
 ### How should I encode the list of the dramatis personae?
 The list of the dramatis personae should be encoded using the element [&lt;castList&gt;](https://tei-c.org/release/doc/tei-p5-doc/de/html/ref-castList.html). This element is part of the element [&lt;front&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-front.html).    
 An example from Macropedius’ *Hecastus*:
@@ -150,9 +150,9 @@ An example from Macropedius’ *Hecastus*:
 The element [&lt;castList&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-castList.html) contains the list of the dramatis personae as printed in the text. The element [&lt;listPerson&gt;](https://tei-c.org/release/doc/tei-p5-doc/en/html/ref-listPerson.html) contains all the speaking characters in the drama. Consequently, the information in both elements may differ. For illustration, if the list of the dramatis personae includes characters that do not speak in the drama, those will be excluded from the element &lt;listPerson&gt;. The distinction between the two elements may also be discerned through their respective attributions. The element &lt;listPerson&gt; is part of the element [&lt;teiHeader&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-teiHeader.html), which encompasses metadata and similar information, the element &lt;castList&gt; is part of the element [&lt;front&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-front.html), which encompasses paratexts preceding the dramatic text.  
 Moreover, a speaker ID is assigned to all speaking characters included in the element &lt;listPerson&gt;. When encoding the dramatic text itself, this ID is used to link the character speeches to the respective character. This ensures that the character speech is always assigned to the correct character, regardless of whether the speaker information in the text is missing, misspelt, or similar.  
 ### How should I encode the prologue?
-The prologue should be encoded using the element [&lt;prologue&gt;](https://tei-c.org/release/doc/tei-p5-doc/en/html/ref-prologue.html).
+The prologue should be encoded using the element [&lt;div&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-div.html) and adding the attribute [type](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-att.typed.html#tei_att.type): &lt;div type="prologue"&gt;.
 ### How should I encode the epilogue?
-The prologue should be encoded using the element [&lt;epilogue&gt;](https://tei-c.org/release/doc/tei-p5-doc/en/html/ref-epilogue.html).
+The epilogue should be encoded using the element [&lt;div&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-div.html) and adding the attribute [type](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-att.typed.html#tei_att.type): &lt;div type="epilogue"&gt;.
 ## FAQs on Encoding the Dramatic Text
 The questions and answers in this subsection pertain to the superordinated element [&lt;body&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-front.html).  
 ### How should I encode stage directions?
@@ -162,7 +162,7 @@ The information should be encoded using the element [&lt;stage&gt;](https://www.
 ### How should I encode the information about the metre at the beginning of a scene?
 The information should be encoded using the element [&lt;stage&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/de/html/ref-stage.html). 
 ### How should I encode an _argumentum_ at the beginning of a scene?  
-Some dramas not only give an _argumentum_ before the beginning of the dramatic text, but also at the beginning of each act and/or scene. This type of _argumentum_ is also encoded using the element [&lt;argument&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-argument.html). An example from Aler’s _Innocentia victrix_:  
+Some dramas not only give an _argumentum_ before the beginning of the dramatic text, but also at the beginning of each act and/or scene. This type of _argumentum_ is encoded using the element [&lt;argument&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-argument.html). An example from Aler’s _Innocentia victrix_:  
 ```xml
 <div type="act" n="1">
   <pb n="3"/>
