@@ -45,7 +45,8 @@
   _includeInOverview: true
   _includeDocx: false
 ```
-
+# Author Names
+We use the Latin name versions.
 # Filenames
 The filename consists of the author’s surname and the main title of their comedy. For NeoLatDraCor, we unify the filenames as follows.
 - We write filenames completely in lowercase. The words are connected through hyphens.
