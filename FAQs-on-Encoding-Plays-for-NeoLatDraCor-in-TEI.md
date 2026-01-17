@@ -1,5 +1,12 @@
 This collection of frequently asked questions (FAQs) has been compiled from enquiries raised in introductory courses on encoding Greek and Neo-Latin texts in TEI at the Ruhr University Bochum and the Freie Universität Berlin since 2021. Thanks to all course participants who have thus contributed to this collection. The FAQs may be further augmented by the working groups involved in building NeoLatDraCor.  
 ## General FAQs
+### How should I name my file?
+The filename consists of the author’s surname and the main title of their comedy. For NeoLatDraCor, we unify the filenames as follows.
+- We write filenames completely in lowercase. The words are connected through hyphens.
+- We distinguish between v and u.
+- We do not give subtitles in the filenames. For instance, it is narssius-gustavus-saucius, not narssius-gustavus-saucius-tragoedia
+- We do not give alternative titles in the filenames unless they are necessary to disambiguate. For instance, it is aler-innocentia-victrix, not aler-innocentia-victrix-sive-genovefa.
+- Some dramatic titles are structured as follows: “a drama/comedy/tragoedia entitled...”. We shorten these titles in the filenames. For instance, it is knuyt-de-slyterhoven-scornetta, not knuyt-de-slyterhoven-comoedia-salebrosa-atque-lepidissima-cui-titulus-scornetta.
 ### Where may I find the encoding guidelines for DraCor TEI files in general?
 All elements used for encoding the plays for DraCor can be found in the DraCor ODD, which includes explanations and examples:  
 DraCor (ed.): DraCor ODD. 23.10.2024. Version 1.1.0. [https://www.dracor.org/doc/odd]( https://www.dracor.org/doc/odd) (last access on 21.12.2025).  
