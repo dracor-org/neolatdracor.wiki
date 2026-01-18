@@ -40,3 +40,5 @@
 * spectator - male spectator
 * uxor - wife
 * villanus - male peasant
+
+_written by Julia Jennifer Beine_
