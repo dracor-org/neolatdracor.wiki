@@ -4,6 +4,7 @@ This wiki includes notes on NeoLatDraCor:
   * [[From Word to TEI]]
 * [[FAQs on Encoding Plays for NeoLatDraCor in TEI]]  
   * [[Overview of Encoded Character Types]]
+  * [[Notes on the Structure of the Dramatic Texts]]
 * [[Central Metadata File]]
   * [[Explanations on the Central Metadata File]]
   * [[How to add a new entry to the Central Metadata File]]
