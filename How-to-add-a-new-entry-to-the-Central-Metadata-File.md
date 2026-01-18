@@ -58,3 +58,5 @@ The filename consists of the author’s surname and the main title of their come
 - We may shorten main titles with long participle constructions. For instance, it is besnecker-amicitia, not besnecker-amicitia-usque-ad-aras-necis-non-interrupta.
 ## Drama title
 - The first letter of the main title and the first letter of the subtitle are capitalised.
+
+_written by Julia Jennifer Beine_
