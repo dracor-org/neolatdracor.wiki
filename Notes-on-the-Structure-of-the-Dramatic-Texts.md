@@ -1,0 +1,7 @@
+# General Notes
+Most dramatic texts provide an act-scene division. The network analysis evaluates the co-occurrences of the speaking characters in a scene. However, some dramas have a one-level structure, only providing acts, not scenes. Other dramas have a three-level structure, including scenes within scenes. This structure influences the network data. Depending on your research question, you may consider adapting the structure in the TEI files which is encoded via `<div>` elements.
+# Dramas with a One-level Structure
+* Lummenaeus’ dramas: The dramatic texts by Lummenaeus are structured into acts, not into scenes. The acts end with a chorus, respectively. Thus, the character speech and the chorus parts could be assessed as scenes within the acts.
+# Dramas with a Three-level Structure
+tba
+ 
