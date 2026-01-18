@@ -4,4 +4,6 @@ Most dramatic texts provide an act-scene division. The network analysis evaluate
 * Lummenaeus’ dramas: The dramatic texts by Lummenaeus are structured into acts, not into scenes. The acts end with a chorus, respectively. Thus, the character speech and the chorus parts could be assessed as scenes within the acts.
 # Dramas with a Three-level Structure
 tba
+
+_written by Julia Jennifer Beine_
  
