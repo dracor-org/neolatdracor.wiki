@@ -18,7 +18,8 @@ The TransLatin team collated the first print with Bolte’s text edition. The Tr
 * _propenere_ to _propellere_ (v. 18, the latter is given in both Bolte and the first print)
 * _inorum_ to _illorum_ (v. 21, the latter is given in both Bolte and the first print)  
 * _ubi_ to _tibi_ (v. 94, the latter is given in both Bolte and the first print) 
-* _lecu_ to _lecti_ (v. 98, the latter is given in both Bolte and the first print)  
+* _lecu_ to _lecti_ (v. 98, the latter is given in both Bolte and the first print) 
+* _cal facto_ to _calfacto_ (v. 177, the latter is given in both Bolte and the first print)  
 
 Moreover, the first letter of a name has been capitalised as suggested by Bolte. The TransLatin file was not uniform in that respect, as it switched between the first print and Bolte’s versions. 
 
