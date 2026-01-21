@@ -14,7 +14,8 @@ The epilogue closes with a passage spoken by “omnes”. It is unclear whether 
 The _cantus_ in 1.4 is not clearly attributed to a speaker in the text. However, the list of characters at the beginning of the scene points to the group of _cives_. Thus, this group is encoded as the speaker or singer of the cantus. (Thanks to Jan Bloemendal for discussing this passage.)
 
 ## Notes on Knuyt de Slyterhoven’s _Scornetta_
-The TransLatin team collated the first print with Bolte’s text edition. Emendations have been encoded to distinguish between the two sources. Minor changes by Bolte, such as adding punctuation or capitalising the first letter of words like _philippus_ or _hispani_, have not been encoded.
+The TransLatin team collated the first print with Bolte’s text edition. Emendations have been encoded to distinguish between the two sources. Minor changes by Bolte, such as adding punctuation or capitalising the first letter of words like _philippus_ or _hispani_, have not been encoded. The NeoLatDraCor also changed:
+_propenere_ to _propellere_ (_propellere_ is given in both Bolte and the first print)
 
 ## Notes on Placentius’ _Susanna_  
 Note that the transcription does not give the text from the source edition meticulously. The transcriber has adapted the text as follows. If these changes have an impact on your research, please take a look at the source edition linked in the TEI header for further details.  
