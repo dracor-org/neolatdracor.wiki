@@ -17,6 +17,7 @@ The _cantus_ in 1.4 is not clearly attributed to a speaker in the text. However,
 The TransLatin team collated the first print with Bolte’s text edition. The TransLatin version tends to follow the punctuation of the first print, but occasionally follows Bolte. Emendations by Bolte have been encoded to distinguish between the two sources. Minor changes by Bolte, such as adding punctuation or capitalising the first letter of words like _philippus_ or _hispani_, have not been encoded. The NeoLatDraCor also changed:  
 * _propenere_ to _propellere_ (the latter is given in both Bolte and the first print)
 * _inorum_ to _illorum_ (the latter is given in both Bolte and the first print)  
+
 Moreover, the first letter of a name has been capitalised as suggested by Bolte. The TransLatin file was not uniform in that respect, as it switched between the first print and Bolte’s versions. 
 
 ## Notes on Placentius’ _Susanna_  
