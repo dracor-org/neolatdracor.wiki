@@ -21,7 +21,7 @@ The TransLatin team collated the first print with Bolte’s text edition. The Tr
 * _lecu_ to _lecti_ (v. 98, the latter is given in both Bolte and the first print) 
 * _cal facto_ to _calfacto_ (v. 177, the latter is given in both Bolte and the first print)  
 
-Moreover, the first letter of a name has been capitalised as suggested by Bolte. The TransLatin file was not uniform in that respect, as it switched between the first print and Bolte’s versions. 
+Moreover, the first letter of a name has been capitalised as suggested by Bolte. The TransLatin file was not uniform in that respect, as it switched between the first print and Bolte’s versions. Note that one verse from the first print is missing in Bolte’s edition while being present in the TransLatin file (_Nescio quid uani me terruit. est coqua nostra_), hence, the line numbers between both editions differ.  
 
 ## Notes on Placentius’ _Susanna_  
 Note that the transcription does not give the text from the source edition meticulously. The transcriber has adapted the text as follows. If these changes have an impact on your research, please take a look at the source edition linked in the TEI header for further details.  
