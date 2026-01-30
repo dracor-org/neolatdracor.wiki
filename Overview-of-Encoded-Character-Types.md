@@ -26,6 +26,7 @@
 * lorarius - male slave-enforcer
 * maritus - husband
 * mater - mother
+* miles - soldier
 * morio - male fool
 * nuncius - male messenger
 * pastor - male pastor (=priest)
