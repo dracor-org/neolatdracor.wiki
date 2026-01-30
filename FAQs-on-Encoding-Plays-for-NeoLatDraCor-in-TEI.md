@@ -262,7 +262,17 @@ Note: “Libe.” is the abbreviation for “Liberi”, children, both of which 
 ### How should I encode the verse number?
 Encode the verse number by adding the attribute [n](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-att.global.html#tei_att.n) to the element [&lt;l&gt;](https://tei-c.org/release/doc/tei-p5-doc/de/html/ref-l.html).  
 ### If one element has more than one attribute, which of these should be mentioned first?
-The attributes should be sorted alphabetically. An example from Macropedius’ _Hecastus_:  
+In the case of the attributes of the &lt;person&gt; elements, we give the most important information first, which is the xml:id. The role and ana attributes are optional. An example from Aler’s _Innocentia_:
+```xml
+<person xml:id="iupiter" sex="MALE" role="deus" ana="https://www.wikidata.org/wiki/Q4649">
+  <persName>Iupiter</persName>
+</person>
+```  
+The attributes of &lt;div&gt; elements are similarly sorted:  
+```xml
+<div type="act" n="1">
+``` 
+For &lt;l&gt;elements, the attributes should be sorted alphabetically. An example from Macropedius’ _Hecastus_:  
 ```xml
 <l n="140" part="I">Tractandi erunt.</l>
 ```  
