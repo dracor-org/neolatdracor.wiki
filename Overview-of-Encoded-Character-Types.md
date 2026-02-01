@@ -21,6 +21,7 @@
 * grex - group of actors
 * iudex - male judge
 * legatus - male legate
+* lena - female pimp
 * leno - male pimp
 * libertus - male freedman
 * lorarius - male slave-enforcer
