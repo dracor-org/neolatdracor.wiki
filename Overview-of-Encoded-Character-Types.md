@@ -30,6 +30,7 @@
 * miles - soldier
 * morio - male fool
 * nuncius - male messenger
+* nutrix - nurse
 * pastor - male pastor (=priest)
 * pastor-shepherd - male shepherd
 * pater - father
