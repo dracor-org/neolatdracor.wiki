@@ -38,6 +38,7 @@
 * prologus - prologue speaker
 * propheta - male prophet
 * puer - son or young male servant
+* rex - king
 * rustica - female peasant
 * serva - female slave (=ancilla)
 * servus - male slave
