@@ -17,7 +17,7 @@
 * domina - female slave owner or lady of the house 
 * famulus - male servant
 * filius - son
-* frater-friar - firar
+* frater-friar - friar
 * grex - group of actors
 * iudex - male judge
 * legatus - male legate
