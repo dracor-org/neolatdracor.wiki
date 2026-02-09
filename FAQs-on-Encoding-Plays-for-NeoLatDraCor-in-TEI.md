@@ -292,5 +292,6 @@ An example from Menander’s *Dyskolos*:
 The passage should be encoded using the element [&lt;sic&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-sic.html). This markup substitutes the *obeli*.  
 ### How should I encode a conjecture?
 The conjecture should be encoded using the element [&lt;corr&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/examples-corr.html). This markup substitutes the angle brackets found in the text edition.  
+If the editor provides a conjecture to fill a gap, e.g. a lost passage due to physical damage to the text, you may use the element [&lt;supplied&gt;](https://tei-c.org/release/doc/tei-p5-doc/en/html/ref-supplied.html).
 
 *written by Julia Jennifer Beine*
