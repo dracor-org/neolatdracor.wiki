@@ -11,9 +11,10 @@ This wiki includes notes on NeoLatDraCor:
   * [[How to maintain the Central Metadata File]]
 * Notes on the Subcorpora  
   * Notes on Camerarius digital  
-  * Notes on the Jesuit Drama Corpus  
-  * Notes on the Joannes Luccarus Corpus  
+  * [[Notes on From Stage to Page]]
+  * Notes on the Jesuit Drama Corpus
+  * [[Notes on Ljubljana Jesuit Drama]]   
   * [[Notes on the Macropedius Drama Corpus]]  
-  * Notes on Theatrum Neolatinum  
+  * [[Notes on Theatrum Neolatinum]]  
   * [[Notes on TransLatin]]  
 * [[Publications and Presentations]]
