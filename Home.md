@@ -1,5 +1,5 @@
 This wiki includes notes on NeoLatDraCor:  
-* [[About using NeoLatDraCor in research]]
+* [[About using NeoLatDraCor in Research]]
 * [[How to contribute to NeoLatDraCor]]
   * [[Encoding Workflow with the DraCor oXygen Framework]]
   * [[From Word to TEI]]
