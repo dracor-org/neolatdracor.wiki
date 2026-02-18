@@ -1,6 +1,6 @@
 This wiki includes notes on NeoLatDraCor:  
-* [[About using NeoLatDraCor in Research]]
-* [[How to contribute to NeoLatDraCor]]
+* [[About Using NeoLatDraCor in Research]]
+* [[How to Contribute to NeoLatDraCor]]
   * [[Encoding Workflow with the DraCor oXygen Framework]]
   * [[From Word to TEI]]
 * [[FAQs on Encoding Plays for NeoLatDraCor in TEI]]  
@@ -8,8 +8,8 @@ This wiki includes notes on NeoLatDraCor:
   * [[Notes on the Structure of the Dramatic Texts]]
 * [[Central Metadata File]]
   * [[Explanations on the Central Metadata File]]
-  * [[How to add a new entry to the Central Metadata File]]
-  * [[How to maintain the Central Metadata File]]
+  * [[How to Add a New Entry to the Central Metadata File]]
+  * [[How to Maintain the Central Metadata File]]
 * Notes on the Subcorpora  
   * Notes on Camerarius digital  
   * [[Notes on From Stage to Page]]
