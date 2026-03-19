@@ -1,7 +1,7 @@
 This wiki includes notes on NeoLatDraCor:  
 * [[About Using NeoLatDraCor in Research]]
 * [[How to Contribute to NeoLatDraCor]]
-  * [[Encoding Workflow with the DraCor oXygen Framework]]
+  * [[Encoding Workflow with the DraCor Oxygen Framework]]
   * [[From Word to TEI]]
 * [[FAQs on Encoding Plays for NeoLatDraCor in TEI]]  
   * [[Overview of Encoded Character Types]]
