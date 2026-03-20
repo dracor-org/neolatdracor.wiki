@@ -15,6 +15,39 @@ To follow this workflow, work with git locally on your computer, e.g., via the G
 1. Revise the generated TEI file for any remaining issues. You may do this in the oXygen XML editor, using the [DraCor oXygen Framework](https://github.com/dracor-org/neolatdracor/wiki/Encoding-Workflow-with-the-DraCor-oXygen-Framework). 
 1. Commit your revised TEI file to your topic branch. Update the pull request. 
 
+## First Steps for Revising the Automatically Generated TEI File
+1. Download the generated TEI file from your pull request.
+2. Open the file in the Oxygen XML Editor.
+3. You may have multiple entries for one character in the `<particDesc>` and multiple IDs per speaker throughout the file. For instance:
+```xml
+               <person xml:id="ac">
+                  <persName>Ac.</persName>
+               </person>
+               <person xml:id="aco">
+                  <persName>Aco.</persName>
+               </person>
+               <person xml:id="acol">
+                  <persName>Acol.</persName>
+               </person>
+               <person xml:id="acola">
+                  <persName>Acola.</persName>
+               </person>
+               <person xml:id="acolas">
+                  <persName>Acolas.</persName>
+               </person>
+               <person xml:id="acolastus">
+                  <persName>Acolastus</persName>
+               </person>
+```
+4. First, unify the speaker IDs throughout the TEI file via the find and replace function. For instance, search for `<sp who="#ac">` and replace it with `<sp who="#acolastus">`, then search for `<sp who="#aco">` and replace it with `<sp who="#acolastus">`, and so on. After unifying all speaker IDs to "acolastus", delete the superfluous entries in the `<particDesc>` and only add/keep the unified ID:
+```xml
+               <person xml:id="acolastus">
+                  <persName>Acolastus</persName>
+               </person>
+```
+5. Search for `<sp who="#unknown">` and add the missing information.
+6. Search for `part="">` for the parts of a verse spoken by more than one character (antilabe). Add "I" for the verse beginning, "F" for the verse end, and "M" for any verse part in between, if applicable.
+
 ## Comments on the TransLatin Word Files
 If you choose to mark up a play related to the TransLatin project in Word, please consider the following aspects.  
 
