@@ -167,9 +167,9 @@ The questions and answers in this subsection pertain to the superordinated eleme
 ### How should I encode stage directions?
 Stage directions should be encoded using the element [&lt;stage&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/de/html/ref-stage.html).  
 ### How should I encode the text passage at the beginning of each scene which lists all the characters appearing in the respective scene?
-The information should be encoded using the element [&lt;stage&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/de/html/ref-stage.html).  
+The information should be encoded using the element [&lt;stage&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/de/html/ref-stage.html). You may add `type ="characters"` as an attribute.  
 ### How should I encode the information about the metre at the beginning of a scene?
-The information should be encoded using the element [&lt;stage&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/de/html/ref-stage.html). 
+The information should be encoded using the element [&lt;stage&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/de/html/ref-stage.html). You may add `type ="delivery"` as an attribute. 
 ### How should I encode an _argumentum_ at the beginning of a scene?  
 Some dramas not only give an _argumentum_ before the beginning of the dramatic text, but also at the beginning of each act and/or scene. This type of _argumentum_ is encoded using the element [&lt;argument&gt;](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-argument.html). An example from Aler’s _Innocentia victrix_:  
 ```xml
