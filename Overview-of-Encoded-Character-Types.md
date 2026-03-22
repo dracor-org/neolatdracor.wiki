@@ -53,6 +53,7 @@
 * prologus - prologue speaker
 * propheta - male prophet
 * puer - son or young male servant
+* queastor-pardoner - pardoner
 * rex - king
 * rustica - female peasant
 * scabinus - juryman
