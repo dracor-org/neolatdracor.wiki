@@ -1,4 +1,4 @@
-This Wiki includes notes on NeoLatDraCor. It is licensed under [CC BY4.0](https://creativecommons.org/licenses/by/4.0/).  
+This Wiki includes notes on NeoLatDraCor. It is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).  
 * [[About Using NeoLatDraCor in Research]]
 * [[How to Contribute to NeoLatDraCor]]
   * [[Encoding Workflow with the DraCor Oxygen Framework]]
