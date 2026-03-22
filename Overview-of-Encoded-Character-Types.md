@@ -43,6 +43,7 @@
 * pater - father
 * praeco - male herald
 * praelatus - male prelate
+* prior - male prior
 * prologus - prologue speaker
 * propheta - male prophet
 * puer - son or young male servant
