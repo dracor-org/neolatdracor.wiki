@@ -6,4 +6,5 @@
 * `<div type="epigram">`: epigram/epigramma
 * `<div type="anagram">`: anagram/anagramma
 * `<div type="imprimatur">`: approbatio
+* `<div type="privilege">`: printing privilege / privilegio
 * `<div type="additionalText">`: any other type of paratext outside of the dramatic text itself
