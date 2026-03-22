@@ -35,6 +35,7 @@
 * maritus - husband
 * mater - mother
 * miles - soldier
+* medicus - male doctor
 * morio - male fool
 * nuncius - male messenger
 * nutrix - nurse
