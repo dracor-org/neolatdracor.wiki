@@ -51,6 +51,7 @@
 * pastor - male pastor (=priest)
 * pastor-shepherd - male shepherd
 * pater - father
+* pauper - poor person
 * praeco - male herald
 * praelatus - male prelate
 * prior - male prior
