@@ -3,6 +3,7 @@
 * actor - actor
 * adulescens - young man
 * advocatus - male advocate
+* agricola - farmer
 * allegoria - allegorical character, including personification
 * amicus - male friend
 * ancilla - female slave (=serva)
