@@ -1,4 +1,5 @@
 * actor - actor
+* adulescens - young man
 * advocatus - lawyer
 * allegoria - allegorical character, including personification
 * amicus - male friend
@@ -19,6 +20,7 @@
 * filius - son
 * frater-friar - friar
 * grex - group of actors
+* imperator - emperor
 * iudex - male judge
 * legatus - male legate
 * lena - female pimp
