@@ -4,6 +4,7 @@
 * allegoria - allegorical character, including personification
 * amicus - male friend
 * ancilla - female slave (=serva)
+* canonicus - male canon
 * cardinalis - male cardinal
 * carnifex - hangman
 * caupo - innkeeper
