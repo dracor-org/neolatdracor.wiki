@@ -9,8 +9,10 @@ Sometimes, the speaker attribution line may include a stage direction. TEI P5 do
 `<speaker>CHORVS ISRAELIT. PLANGENTIVM.</speaker>`  
 
 However, if the stage direction has been separated from the speaker attribution typographically, e.g., by adding a paragraph break, the speaker attribution and stage direction are encoded separately. For example, see Knuyt de Slyterhoven’s _Scornetta_:  
-`<speaker>Codrus</speaker>`
-`<stage>ad spectantes.</stage>`
+```xml
+<speaker>Codrus</speaker>
+<stage>ad spectantes.</stage>
+```
 
 _written by Julia Jennifer Beine_
  
