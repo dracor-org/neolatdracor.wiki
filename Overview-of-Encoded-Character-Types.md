@@ -22,6 +22,7 @@
 * diabolus - devil
 * didascalus - teacher (also used for ludimagister)
 * discipulus - male pupil
+* dives - rich person
 * domina - female slave owner or lady of the house 
 * episcopus - male bishop
 * famulus - male servant
