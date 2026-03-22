@@ -5,8 +5,11 @@ Most dramatic texts provide an act-scene division. The network analysis evaluate
 # Dramas with a Three-level Structure
 tba
 # Stage Directions
-Sometimes, the speaker attribution may include a stage direction. TEI P5 does not allow `<stage>` elements in `<speaker>` elements. Thus, these passages are currently only encoded as `<speaker>` elements. For illustration, see Lummenaeus’ _Carcer Babylonius_:  
-`<speaker>CHORVS ISRAELIT. PLANGENTIVM.</speaker>`
+Sometimes, the speaker attribution line may include a stage direction. TEI P5 does not allow `<stage>` elements in `<speaker>` elements. Thus, these passages are currently only encoded as `<speaker>` elements. For illustration, see Lummenaeus’ _Carcer Babylonius_:  
+`<speaker>CHORVS ISRAELIT. PLANGENTIVM.</speaker>`  
+However, if the stage direction has been separated from the speaker attribution typographically, e.g., by adding a paragraph break, the speaker attribution and stage direction are encoded separately. For example, see Knuyt de Slyterhoven’s _Scornetta_:  
+`<speaker>Codrus</speaker>`
+`<stage>ad spectantes.</stage>`
 
 _written by Julia Jennifer Beine_
  
