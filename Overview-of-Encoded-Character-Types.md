@@ -45,6 +45,7 @@
 * nobilis - nobleman
 * nuncius - male messenger
 * nutrix - nurse
+* orator - orator
 * papa - pope
 * pastor - male pastor (=priest)
 * pastor-shepherd - male shepherd
