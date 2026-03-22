@@ -19,7 +19,7 @@
 * dea - goddess
 * deus - god
 * diabolus - devil
-* didascalus - teacher
+* didascalus - teacher (also used for ludimagister)
 * discipulus - male pupil
 * domina - female slave owner or lady of the house 
 * episcopus - male bishop
