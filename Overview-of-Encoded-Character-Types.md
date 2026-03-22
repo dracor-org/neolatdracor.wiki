@@ -38,6 +38,7 @@
 * mater - mother
 * miles - soldier
 * medicus - male physician
+* mercator - merchant
 * morio - male fool
 * nuncius - male messenger
 * nutrix - nurse
