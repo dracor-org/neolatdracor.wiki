@@ -68,6 +68,6 @@
 * spectator - male spectator
 * uxor - wife
 * villanus - male peasant
-* virgo - young woman / young girl / virgin
+* virgo - young woman / young girl / virgin (also used for puella)
 
 _written by Julia Jennifer Beine_
