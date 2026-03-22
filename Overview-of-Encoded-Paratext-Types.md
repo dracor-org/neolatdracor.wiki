@@ -8,3 +8,5 @@
 * `<div type="imprimatur">`: approbatio
 * `<div type="privilege">`: printing privilege / privilegio
 * `<div type="additionalText">`: any other type of paratext outside of the dramatic text itself
+
+_written by Julia Jennifer Beine_
