@@ -2,7 +2,7 @@
 * academicus - male academic
 * actor - actor
 * adulescens - young man
-* advocatus - lawyer
+* advocatus - male lawyer
 * allegoria - allegorical character, including personification
 * amicus - male friend
 * ancilla - female slave (=serva)
