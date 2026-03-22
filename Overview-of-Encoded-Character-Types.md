@@ -1,3 +1,4 @@
+* abbas - abbot
 * actor - actor
 * adulescens - young man
 * advocatus - lawyer
