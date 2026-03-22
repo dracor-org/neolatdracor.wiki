@@ -4,6 +4,9 @@ Most dramatic texts provide an act-scene division. The network analysis evaluate
 * Lummenaeus’ dramas: The dramatic texts by Lummenaeus are structured into acts, not into scenes. The acts end with a chorus, respectively. Thus, the character speech and the chorus parts could be assessed as scenes within the acts.
 # Dramas with a Three-level Structure
 tba
+# Stage Directions
+Sometimes, the speaker attribution may include a stage direction. TEI P5 does not allow `<stage>` elements in `<speaker>` elements. Thus, these passages are currently only encoded as `<speaker>` elements. For illustration, see Lummenaeus’ _Carcer Babylonius_:  
+`<speaker>CHORVS ISRAELIT. PLANGENTIVM.</speaker>`
 
 _written by Julia Jennifer Beine_
  
