@@ -6,6 +6,7 @@ This wiki includes notes on NeoLatDraCor:
 * [[FAQs on Encoding Plays for NeoLatDraCor in TEI]]  
   * [[Overview of Encoded Character Types]]
   * [[Overview of Encoded Paratext Types]]
+  * [[Overview of Encoded Stage Direction Types]]
   * [[Notes on the Structure of the Dramatic Texts]]
 * [[Central Metadata File]]
   * [[Explanations on the Central Metadata File]]
