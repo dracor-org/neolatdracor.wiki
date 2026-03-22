@@ -24,7 +24,7 @@ In NeoLatDraCor, `<stage type="delivery">` may be used to encode any information
 
 For NeoLatDraCor, `<stage type="time">` has been added, indicating that the stage direction states when a speech is delivered.  
 
-`<stage type="ref">` indicates that the stage direction gives the model of a scene, e.g.  
+The new type `<stage type="ref">` indicates that the stage direction gives the model of a scene, e.g.  
 `<stage type="ref">Ex capite secundo Sapientiae Salomonis.</stage>`
 
 Moreover, in some dramas, the characters participating in a scene are listed at the beginning of a scene, not necessarily indicating their entrance. These text parts are encoded with `<stage type="characters">`. 
