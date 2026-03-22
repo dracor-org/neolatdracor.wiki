@@ -2,7 +2,7 @@
 * academicus - male academic
 * actor - actor
 * adulescens - young man
-* advocatus - male lawyer
+* advocatus - male advocate
 * allegoria - allegorical character, including personification
 * amicus - male friend
 * ancilla - female slave (=serva)
@@ -11,6 +11,7 @@
 * cardinalis - male cardinal
 * carnifex - hangman
 * caupo - innkeeper
+* causidicus - male pleader/advocate
 * chorus - chorus
 * claviger - keybearer
 * cognatus - male relative
