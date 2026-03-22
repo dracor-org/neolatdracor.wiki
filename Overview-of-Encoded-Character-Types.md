@@ -40,6 +40,7 @@
 * medicus - male physician
 * mercator - merchant
 * morio - male fool
+* nauclerus - shipowner
 * nobilis - nobleman
 * nuncius - male messenger
 * nutrix - nurse
