@@ -28,7 +28,7 @@
 * filius - son
 * frater-friar - male friar
 * grex - group of actors
-* imperator - emperor
+* imperator - emperor / military leader
 * iudex - male judge
 * legatus - male legate
 * lena - female pimp
