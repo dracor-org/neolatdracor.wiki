@@ -1,0 +1,9 @@
+* `<div type="argument">`: argumentum/perioche
+* `<castList>`: list of the dramatis personae
+* `<div type="dedication">`: dedication by the author
+* `<div type="epistle">`: epistle to the author
+* `<div type="preface">`: letter to the reader / ad lectorem / lectori
+* `<div type="epigram">`: epigram/epigramma
+* `<div type="anagram">`: anagram/anagramma
+* `<div type="imprimatur">`: approbatio
+* `<div type="additionalText">`: any other type of paratext outside of the dramatic text itself
