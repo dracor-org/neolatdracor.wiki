@@ -53,6 +53,7 @@
 * puer - son or young male servant
 * rex - king
 * rustica - female peasant
+* scabinus - juryman
 * serva - female slave (=ancilla)
 * servus - male slave
 * spectator - male spectator
