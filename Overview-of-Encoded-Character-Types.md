@@ -26,6 +26,7 @@
 * domina - female slave owner or lady of the house 
 * episcopus - male bishop
 * famulus - male servant
+* fenerator - moneylender
 * filius - son
 * frater-friar - male friar
 * grex - group of actors
