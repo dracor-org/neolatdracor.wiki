@@ -1,6 +1,25 @@
-* `<stage type="delivery">`: gives the metrum of the speech, e.g.:  
-`<stage type="delivery">Senarii.</stage>`
-* `<stage type="speakers">`: gives the speakers of a scene, e.g.:  
-`<stage type="speakers">GENIVS, APOLLO.</stage>`
-* `<stage type="setting">`: gives the setting of a scene, e.g.:  
-`<stage type="setting">Exhibitio. Theatrum est Infernus ex quo damnati incondite, &amp; confusè canunt his verbis:<stage>`
+Encoders may specify `<stage>` elements through type attributes, but they do not have to do so.
+
+The TEI P5 guidelines suggest the following [type values](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-stage.html#tei_att.type):
+* setting
+  * describes a setting.
+* entrance
+  * describes an entrance.
+* exit
+  * describes an exit.
+* business
+  * describes stage business.
+* novelistic
+  * is a narrative, motivating stage direction.
+* delivery
+  * describes how a character speaks.
+* modifier
+  * gives some detail about a character.
+* location
+  * describes a location.
+* mixed
+  * more than one of the above
+
+In NeoLatDraCor, `<stage type="delivery">` may be used to encode any information on the way a text part is spoken, including information on metrics or musical accompaniment. 
+
+Moreover, in some dramas, the characters participating in a scene are listed at the beginning of a scene, not necessarily indicating their entrance. These text parts are encoded with `<stage type="characters">`. 
