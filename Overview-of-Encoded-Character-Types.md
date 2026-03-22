@@ -4,6 +4,7 @@
 * allegoria - allegorical character, including personification
 * amicus - male friend
 * ancilla - female slave (=serva)
+* cardinalis - male cardinal
 * carnifex - hangman
 * caupo - innkeeper
 * chorus - chorus
@@ -16,9 +17,10 @@
 * didascalus - teacher
 * discipulus - male pupil
 * domina - female slave owner or lady of the house 
+* episcopus - male bishop
 * famulus - male servant
 * filius - son
-* frater-friar - friar
+* frater-friar - male friar
 * grex - group of actors
 * imperator - emperor
 * iudex - male judge
@@ -33,10 +35,12 @@
 * morio - male fool
 * nuncius - male messenger
 * nutrix - nurse
+* papa - pope
 * pastor - male pastor (=priest)
 * pastor-shepherd - male shepherd
 * pater - father
 * praeco - male herald
+* praelatus - male prelate
 * prologus - prologue speaker
 * propheta - male prophet
 * puer - son or young male servant
