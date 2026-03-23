@@ -1,7 +1,7 @@
 # General Notes
 Most dramatic texts provide an act-scene division. The network analysis evaluates the co-occurrences of the speaking characters in a scene. However, some dramas have a one-level structure, only providing acts, not scenes. Other dramas have a three-level structure, including scenes within scenes. This structure influences the network data. Depending on your research question, you may consider adapting the structure in the TEI files which is encoded via `<div>` elements.
 # Dramas with a One-level Structure
-* Lummenaeus’ dramas: The dramatic texts by Lummenaeus are structured into acts, not into scenes. The acts end with a chorus, respectively. Thus, the character speech and the chorus parts could be assessed as scenes within the acts.
+* Lummenaeus’ dramas: The dramatic texts by Lummenaeus are structured into acts, not into scenes, with _Iephte_ being an exception. The acts end with a chorus, respectively. Thus, the character speech and the chorus parts could be assessed as scenes within the acts.
 * Eusebius’ _Plausus luctificae Mortis_ consists of one act. However, the different characters or dancers approach death one after another (see Jozef IJsewijn: A Latin Death-dance play of 1532. In: Humanistica Lovaniensia 18(1969). pp. 77–94. 77f.). Based on this performance practice, a scene division has been added to better assess the co-occurrences in the play.
 # Dramas with a Three-level Structure
 tba
