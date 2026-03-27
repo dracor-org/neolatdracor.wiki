@@ -30,3 +30,5 @@ The new value `<stage type="ref">` indicates that the stage direction gives the 
 Moreover, in some dramas, the characters participating in a scene are listed at the beginning of a scene, not necessarily indicating their entrance. These text parts are encoded with `<stage type="characters">`. 
 
 For an illustration of how to use the various type values mentioned above, see Aler’s [_Innocentia victrix sive Genovefa_](https://github.com/dracor-org/neolatdracor/blob/main/tei/aler-innocentia-victrix.xml).
+
+_written by Julia Jennifer Beine_
