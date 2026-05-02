@@ -4,7 +4,7 @@ This Wiki includes notes on NeoLatDraCor. It is licensed under [CC BY 4.0](https
   * [[Encoding Workflow with the DraCor Oxygen Framework]]
   * [[From Word to TEI]]
 * [[FAQs on Encoding Plays for NeoLatDraCor in TEI]]  
-  * [[Overview of Encoded Character Types]]
+  * [[Overview of Encoded Roles and Character Types]]
   * [[Overview of Encoded Paratext Types]]
   * [[Overview of Encoded Stage Direction Types]]
   * [[Notes on the Structure of the Dramatic Texts]]
