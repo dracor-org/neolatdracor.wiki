@@ -7,6 +7,7 @@
 * allegoria - allegorical character, including personification
 * amicus - male friend
 * ancilla - female slave (=serva)
+* angelus - angel
 * astronomus - male astronomer
 * canonicus - male canon
 * cardinalis - male cardinal
