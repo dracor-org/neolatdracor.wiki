@@ -7,6 +7,7 @@
 * `<div type="anagram">`: anagram/anagramma
 * `<div type="imprimatur">`: approbatio
 * `<div type="privilege">`: printing privilege / privilegio
+* `<div type="performance">`: information on the performance
 * `<div type="additionalText">`: any other type of paratext outside of the dramatic text itself
 
 _written by Julia Jennifer Beine_
