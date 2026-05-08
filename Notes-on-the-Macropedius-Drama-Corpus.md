@@ -28,4 +28,8 @@ Oeconomus (Oec.)
 Daetrus (Daet.)  
 The others speak verses together in a group (grex).  
 
+## Notes on Macropedius’ “Iesus scholasticus” (1556)
+### Notes on the Speaker Information
+In scenes 4.3, 4.4. and 5.8, members of an undertemined group (_caeteri_) are speaking, named “A”, “B”, “C”, and “D”. It is not clear which characters are meant; thus, they are encoded as new characters named “A”, “B”, “C”, and “D” which belong to the group “caeteri”.
+
 *written by Julia Jennifer Beine*
