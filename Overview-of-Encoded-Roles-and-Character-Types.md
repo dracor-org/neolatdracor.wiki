@@ -6,7 +6,7 @@
 * agricola - farmer
 * allegoria - allegorical character, including personification
 * amicus - male friend
-* ancilla - female slave (=serva)
+* ancilla - female slave (= serva)
 * angelus - angel
 * astronomus - male astronomer
 * canonicus - male canon
@@ -53,7 +53,7 @@
 * nympha - nymph
 * orator - orator
 * papa - pope
-* pastor - male pastor (=priest)
+* pastor - male pastor (= priest; sacerdos)
 * pastor-shepherd - male shepherd
 * pater - father
 * pauper - poor person
