@@ -28,6 +28,7 @@
 * episcopus - male bishop
 * famulus - male servant
 * fenerator - moneylender
+* filia - daughter
 * filius - son
 * frater-friar - male friar
 * grex - group of actors
