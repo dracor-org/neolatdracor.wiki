@@ -69,6 +69,7 @@
 * servus - male slave
 * spectator - male spectator
 * uxor - wife
+* vicinus - male neighbour
 * villanus - male peasant
 * virgo - young woman / young girl / virgin (also used for puella)
 
