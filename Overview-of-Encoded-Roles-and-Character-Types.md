@@ -36,7 +36,7 @@
 * legatus - male legate
 * lena - female pimp
 * leno - male pimp
-* libertus - male freedman
+* libertus - male freedman (= libertinus)
 * lorarius - male slave-enforcer
 * maritus - husband
 * mater - mother
