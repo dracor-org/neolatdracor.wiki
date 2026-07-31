@@ -38,6 +38,7 @@
 * lena - female pimp
 * leno - male pimp
 * libertus - male freedman (= libertinus)
+* libitinarius - male undertaker
 * lorarius - male slave-enforcer
 * maritus - husband
 * mater - mother
