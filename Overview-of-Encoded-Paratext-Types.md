@@ -1,5 +1,6 @@
 * `<div type="argument">`: argumentum/perioche
 * `<castList>`: list of the dramatis personae
+* `<div type="contents">`: table of contents
 * `<div type="dedication">`: dedication by the author
 * `<div type="epistle">`: epistle to the author
 * `<div type="preface">`: letter to the reader / ad lectorem / lectori
