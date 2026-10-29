@@ -13,6 +13,11 @@ You may open a pull request to contribute a TEI file validating against the late
 
 Note that any (edited) text to be published in NeoLatDraCor must be in the public domain or the copyright owner(s) of the text edition must have granted permission for its publication under the [CC0 licence](https://creativecommons.org/publicdomain/zero/1.0/).
 
+## Get involved as a lecturer
+You may introduce your students to digital methods and let them encode Neo-Latin dramas to be published in NeoLatDraCor, thereby fostering student research. For a related teaching concept, see the following article and Moodle course:  
+* Beine, Julia Jennifer: Einführung: Digitale Methoden in der (Klassischen) Philologie und Literaturwissenschaft. In: forTEXT. Textannotation in der Hochschullehre (2026). [https://journal.fortext.org/article/id/4803/](https://journal.fortext.org/article/id/4803/). _Forthcoming (peer-reviewed)_.  
+* Beine, Julia Jennifer: Einführung: Digitale Methoden in der (Klassischen) Philologie und Literaturwissenschaft [Moodlekurs]. Zenodo 2026. [https://doi.org/10.5281/zenodo.20118654](https://doi.org/10.5281/zenodo.20118654) (access interactively via: Virtuelle Hochschule Bayern (ed.): OER@vhb. 2026. [https://oer.vhb.org/edu-sharing/components/render/9089c369-bb3d-4509-89c3-69bb3d950944/](https://oer.vhb.org/edu-sharing/components/render/9089c369-bb3d-4509-89c3-69bb3d950944/), last access on 06.09.2026).
+
 ## Start a collaboration
 If you have or plan a project on digitising Neo-Latin drama, you may contact Julia J. Beine to discuss a collaboration. All working groups involved meet at regular jours fixes every third month.
 
