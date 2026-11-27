@@ -1,7 +1,7 @@
 # Publications and Presentations
 ## Posters
 * Synovcová Borovičková, Jana; Bobková-Valentová, Kateřina; Lehečka, Boris: Theatrum Neolatinum: From 
-Manuscript to Digital Edition. Humanities and Social Sciences from the Perspective of Digital Humanities, Palacký University Olomouc, Olomouc, 05.11.2026 [https://doi.org/10.5281/zenodo.22895816](https://doi.org/10.5281/zenodo.22895816).
+Manuscript to Digital Edition. Humanities and Social Sciences from the Perspective of Digital Humanities, Palacký University Olomouc, Olomouc, 05.11.2026. [https://doi.org/10.5281/zenodo.22895816](https://doi.org/10.5281/zenodo.22895816).
 * Beine, Julia Jennifer: Introducing NeoLatDraCor, a Research-Oriented Corpus for the Study of Neo-Latin Drama. Humanities and Social Sciences from the Perspective of Digital Humanities, Palacký University Olomouc, Olomouc, 05.11.2026. [https://doi.org/10.5281/zenodo.23644154](https://doi.org/10.5281/zenodo.23644154).
 * Beine, Julia Jennifer: Introducing NeoLatDraCor, a Research-Oriented Corpus for the Study of Neo-Latin Drama. 19th Congress of the International Association for Neo-Latin Studies, Aix-Marseille Université, Aix-en-Provence, 18.07.2025. [https://doi.org/10.5281/zenodo.15551942](https://doi.org/10.5281/zenodo.15551942).
 ## Presentations
